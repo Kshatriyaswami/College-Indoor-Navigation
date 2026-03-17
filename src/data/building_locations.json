@@ -1,0 +1,85 @@
+{
+    "locations": [
+        {
+            "location_id": "lab-programming",
+            "name": "Programming Lab",
+            "room_number": "131",
+            "department_id": "computer-eng",
+            "floor": "first",
+            "svg_id": "LAB_COMP",
+            "type": "lab"
+        },
+        {
+            "location_id": "lab-network",
+            "name": "Network Lab",
+            "room_number": "132",
+            "department_id": "computer-eng",
+            "floor": "first",
+            "svg_id": "LAB_COMP",
+            "type": "lab"
+        },
+        {
+            "location_id": "hod-comp",
+            "name": "HOD Computer Engineering",
+            "room_number": "102",
+            "department_id": "computer-eng",
+            "floor": "first",
+            "svg_id": "FACULTY_F1",
+            "type": "office"
+        },
+        {
+            "location_id": "staff-comp",
+            "name": "Computer Faculty Staff Room",
+            "room_number": "103",
+            "department_id": "computer-eng",
+            "floor": "first",
+            "svg_id": "FACULTY_F1",
+            "type": "office"
+        },
+        {
+            "location_id": "class-101",
+            "name": "Classroom 101",
+            "room_number": "101",
+            "department_id": "computer-eng",
+            "floor": "first",
+            "svg_id": "CLASS_101_135",
+            "type": "classroom"
+        },
+        {
+            "location_id": "class-102",
+            "name": "Classroom 102",
+            "room_number": "102",
+            "department_id": "computer-eng",
+            "floor": "first",
+            "svg_id": "CLASS_101_135",
+            "type": "classroom"
+        },
+        {
+            "location_id": "principal-office",
+            "name": "Principal Office",
+            "room_number": "G10",
+            "department_id": "sci-hum",
+            "floor": "ground",
+            "svg_id": "OFFICE_G",
+            "type": "office"
+        },
+        {
+            "location_id": "admin-office",
+            "name": "Admin Office",
+            "room_number": "G11",
+            "department_id": "sci-hum",
+            "floor": "ground",
+            "svg_id": "OFFICE_G",
+            "type": "office"
+        },
+        {
+            "location_id": "thermal-lab",
+            "name": "Thermal Lab",
+            "room_number": "G05",
+            "department_id": "mech-eng",
+            "floor": "ground",
+            "svg_id": "LABS_LEFT_G",
+            "type": "lab"
+        }
+    ]
+}

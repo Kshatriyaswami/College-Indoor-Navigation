@@ -1,0 +1,23 @@
+{
+  "routing": [
+    {
+      "case": "Short",
+      "nodes": 3,
+      "time_ms": 0.0
+    },
+    {
+      "case": "Medium",
+      "nodes": 7,
+      "time_ms": 0.0
+    },
+    {
+      "case": "Long",
+      "nodes": 8,
+      "time_ms": 0.0
+    }
+  ],
+  "weights": "PASS",
+  "consistency": "FAIL: 63 orphans",
+  "faculty": "FAIL",
+  "errors": []
+}

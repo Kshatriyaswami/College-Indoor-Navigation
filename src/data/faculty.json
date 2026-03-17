@@ -1,0 +1,1287 @@
+{
+  "faculty": [
+    {
+      "id": "fac-1",
+      "name": "Mrs. Sheetal N. Gosavi",
+      "designation": "Sr.Lecturer",
+      "department": "Computer Technology",
+      "room_number": "126",
+      "location_id": "lab-126",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "LAB_INCHARGE",
+      "image": "/images/staff/computer/gosavi mam.jpg"
+    },
+    {
+      "id": "fac-nikam",
+      "name": "Mr. Prasanna Nikam",
+      "designation": "Lecturer",
+      "department": "Computer Technology",
+      "room_number": "200-B",
+      "location_id": "room-200b",
+      "metadata": {
+        "verified": "yes",
+        "note": "Cabin listed as 206 (Wall to toilet)"
+      },
+      "staff_type": "FACULTY",
+      "image": "/images/staff/computer/prasanna nikam.jpg"
+    },
+    {
+      "id": "fac-patil",
+      "name": "Mr. Vishal Patil",
+      "designation": "Lecturer",
+      "department": "Computer Technology",
+      "room_number": "200-A",
+      "location_id": "room-200",
+      "metadata": {
+        "verified": "yes",
+        "note": "Cabin listed as 206 (Wall to store)"
+      },
+      "staff_type": "FACULTY",
+      "image": "/images/staff/computer/vishal patil .jpg"
+    },
+    {
+      "id": "fac-2",
+      "name": "Mr. Dattu B. Zambare",
+      "designation": "Lecturer",
+      "department": "Computer Technology",
+      "room_number": "127",
+      "location_id": "lab-127",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "LAB_INCHARGE",
+      "image": "/images/staff/computer/zambre sir .jpg"
+    },
+    {
+      "id": "fac-3",
+      "name": "Ms. Shivani S. Shinde",
+      "designation": "Lecturer",
+      "department": "Computer Technology",
+      "room_number": "128",
+      "location_id": "lab-128",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "LAB_INCHARGE",
+      "image": "/images/staff/computer/shivani shinde .jpg"
+    },
+    {
+      "id": "fac-4",
+      "name": "Mr. Prashant G. Aher",
+      "designation": "Sr.Lecturer",
+      "department": "Computer Technology",
+      "room_number": "129",
+      "location_id": "lab-129",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "LAB_INCHARGE",
+      "image": "/images/staff/computer/aher sir .jpg"
+    },
+    {
+      "id": "fac-5",
+      "name": "Mr. Gautam M. Lodha",
+      "designation": "Sr.Lecturer",
+      "department": "Computer Technology",
+      "room_number": "130",
+      "location_id": "lab-130",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "LAB_INCHARGE",
+      "image": "/images/staff/computer/lodha sir .jpg"
+    },
+    {
+      "id": "fac-6",
+      "name": "Mrs. Shital M. Devadhe",
+      "designation": "Lecturer",
+      "department": "Computer Technology",
+      "room_number": "131",
+      "location_id": "lab-131",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "LAB_INCHARGE",
+      "image": "/images/staff/computer/devade mam.jpg"
+    },
+    {
+      "id": "fac-7",
+      "name": "Mr. Sharad S. Pawar",
+      "designation": "Lecturer",
+      "department": "Electronics & Telecommunication",
+      "room_number": "109",
+      "location_id": "lab-109",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "LAB_INCHARGE",
+      "image": "/images/staff/entc/sharad pawar.jpg"
+    },
+    {
+      "id": "fac-8",
+      "name": "Miss Megha B. Shinde",
+      "designation": "Lecturer",
+      "department": "Computer Technology",
+      "room_number": "112",
+      "location_id": "lab-112",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "LAB_INCHARGE",
+      "image": "/images/staff/computer/megha shinde.jpg"
+    },
+    {
+      "id": "fac-9",
+      "name": "Mr. Parag R. Sali",
+      "designation": "Head Of Department",
+      "department": "Computer Technology",
+      "room_number": "132",
+      "location_id": "office-132",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "HOD",
+      "image": "/images/staff/computer/sali sir.jpg"
+    },
+    {
+      "id": "fac-10",
+      "name": "Ms. Swati M. Bachhav",
+      "designation": "Lecturer",
+      "department": "Electronics & Telecommunication",
+      "room_number": "107",
+      "location_id": "lab-107",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "LAB_INCHARGE",
+      "image": "/images/staff/entc/swati bachhav.jpg"
+    },
+    {
+      "id": "fac-11",
+      "name": "Mrs. Pratiksha V. Narale",
+      "designation": "Lecturer",
+      "department": "Electronics & Telecommunication",
+      "room_number": "106",
+      "location_id": "lab-106",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "LAB_INCHARGE",
+      "image": "/images/staff/entc/pratiksha narale.jpg"
+    },
+    {
+      "id": "fac-12",
+      "name": "Mr. Jitendra V. Shimpi",
+      "designation": "Instructor",
+      "department": "Electronics & Telecommunication",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "BSc Electronics",
+        "experience": "34 years",
+        "area_of_interest": "Electronics Sectors",
+        "email": "shimpi.jvpoly@snjb.org"
+      },
+      "staff_type": "TECHNICIAN",
+      "image": "/images/staff/entc/jitendra shimpi.jpg"
+    },
+    {
+      "id": "fac-13",
+      "name": "Ms. Pallavi S. Patil",
+      "designation": "Lecturer",
+      "department": "Electronics & Telecommunication",
+      "room_number": "103",
+      "location_id": "lab-103",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "LAB_INCHARGE",
+      "image": "/images/staff/entc/pallavi patil.jpg"
+    },
+    {
+      "id": "fac-14",
+      "name": "Mr. Manish A. Nalawade",
+      "designation": "Lecturer",
+      "department": "Electronics & Telecommunication",
+      "room_number": "102",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "no"
+      },
+      "staff_type": "FACULTY"
+    },
+    {
+      "id": "fac-33",
+      "name": "Ms. Lajima Bairagi",
+      "designation": "Lecturer",
+      "department": "Electronics & Telecommunication",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "no"
+      },
+      "staff_type": "FACULTY",
+      "image": "/images/staff/entc/lajima bairagi.jpg"
+    },
+    {
+      "id": "fac-34",
+      "name": "Mr. Ravindra D. Ghule",
+      "designation": "Peon",
+      "department": "Electronics & Telecommunication",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "ITI Electrical, MA political Science",
+        "experience": "2 years",
+        "area_of_interest": "Electronics",
+        "email": "ghuleravindra@gmail.com"
+      },
+      "staff_type": "SUPPORT_STAFF",
+      "image": "/images/staff/entc/ravindra ghule.jpg"
+    },
+    {
+      "id": "fac-35",
+      "name": "Mr. Samadhan T. Patil",
+      "designation": "Lecturer",
+      "department": "Electronics & Telecommunication",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "FACULTY",
+      "image": "/images/staff/entc/samadhan patil.jpg"
+    },
+    {
+      "id": "fac-36",
+      "name": "Mr. Yogesh M. Mahale",
+      "designation": "Laboratory Assistant",
+      "department": "Electronics & Telecommunication",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "ITI",
+        "experience": "1 Year",
+        "area_of_interest": "Electrical",
+        "email": "yogeshmahale123@gmail.com"
+      },
+      "staff_type": "TECHNICIAN",
+      "image": "/images/staff/entc/yogesh mahale.jpg"
+    },
+    {
+      "id": "fac-15",
+      "name": "Mr. Nilesh R. Thakare",
+      "designation": "Head Of Department",
+      "department": "Electronics & Telecommunication",
+      "room_number": "133",
+      "location_id": "office-133",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "HOD",
+      "image": "/images/staff/entc/nilesh thakre.jpg"
+    },
+    {
+      "id": "fac-16",
+      "name": "Mr. Parimal B. Dugaje",
+      "designation": "Lecturer",
+      "department": "Science & Humanities",
+      "room_number": "203",
+      "location_id": "lab-203",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "M.Sc.(Physics)",
+        "experience": "17 Years",
+        "area_of_interest": "Physics",
+        "email": "dugaje.pbpoly@snjb.org"
+      },
+      "staff_type": "LAB_INCHARGE",
+      "image": "/images/staff/science and humanities/Mr.Dugaje.jpg"
+    },
+    {
+      "id": "fac-17",
+      "name": "Miss. Manjyot B. Gill",
+      "designation": "Lecturer",
+      "department": "Science & Humanities",
+      "room_number": "204",
+      "location_id": "lab-204",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "M.A. English",
+        "experience": "1 Year",
+        "area_of_interest": "Communication Skill",
+        "email": "gill.mbpoly@snjb.org"
+      },
+      "staff_type": "LAB_INCHARGE",
+      "image": "/images/staff/science and humanities/Ms.Gill.jpg"
+    },
+    {
+      "id": "fac-19",
+      "name": "Mr. Kunal K. Kale",
+      "designation": "Lecturer",
+      "department": "Civil Engineering",
+      "room_number": "014",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "no",
+        "qualification": "B.E(Civil) M.E. Structure",
+        "experience": "13 Years"
+      },
+      "staff_type": "LAB_INCHARGE",
+      "image": "/images/staff/civil/kale sir ph.jpg"
+    },
+    {
+      "id": "fac-21",
+      "name": "Mr. Dipak B. Pawar",
+      "designation": "Head Of Department",
+      "department": "Civil Engineering",
+      "room_number": "013",
+      "location_id": "office-013",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "B.E Civil , M.E. Structure"
+      },
+      "staff_type": "HOD",
+      "image": "/images/staff/civil/pawar sir ph.jpg"
+    },
+    {
+      "id": "fac-22",
+      "name": "Mrs. Meghana M. Wagh",
+      "designation": "Lecturer",
+      "department": "Science & Humanities",
+      "room_number": "010",
+      "location_id": "lab-010",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "M.Sc.(Chemistry), M.Ed",
+        "experience": "23 Years",
+        "area_of_interest": "Chemistry",
+        "email": "wagh.mmpoly@snjb.org"
+      },
+      "staff_type": "LAB_INCHARGE",
+      "image": "/images/staff/science and humanities/Mrs. Wagh.jpg"
+    },
+    {
+      "id": "fac-23",
+      "name": "Mr. Ganesh J. Pagar",
+      "designation": "Lecturer",
+      "department": "Mechanical Engineering",
+      "room_number": "024",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "no"
+      },
+      "staff_type": "FACULTY",
+      "image": "/images/staff/mech/pagar.jpg"
+    },
+    {
+      "id": "fac-24",
+      "name": "Miss Rutuja R. Sonawane",
+      "designation": "Lecturer",
+      "department": "Civil Engineering",
+      "room_number": "009",
+      "location_id": "lab-009",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "B. E. Civil Engineering",
+        "experience": "08 Years"
+      },
+      "staff_type": "LAB_INCHARGE",
+      "image": "/images/staff/civil/rutuja sonawane.jpg"
+    },
+    {
+      "id": "fac-25",
+      "name": "Mr. Amol S. Nankar",
+      "designation": "Sr.Lecturer",
+      "department": "Mechanical Engineering",
+      "room_number": "007",
+      "location_id": "lab-007",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "LAB_INCHARGE",
+      "image": "/images/staff/mech/nanakr sir.jpg"
+    },
+    {
+      "id": "fac-26",
+      "name": "Mr. Shailesh S. Parkhe",
+      "designation": "Lecturer",
+      "department": "Mechanical Engineering",
+      "room_number": "006",
+      "location_id": "lab-006",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "LAB_INCHARGE",
+      "image": "/images/staff/mech/parkhe.jpg"
+    },
+    {
+      "id": "fac-27",
+      "name": "Mr. Kishor S. Sonawane",
+      "designation": "Lecturer",
+      "department": "Mechanical Engineering",
+      "room_number": "004",
+      "location_id": "lab-004",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "LAB_INCHARGE",
+      "image": "/images/staff/mech/sonawane.jpg"
+    },
+    {
+      "id": "fac-28",
+      "name": "Mr. Alkesh S. Ajamere",
+      "designation": "Sr.Lecturer",
+      "department": "Mechanical Engineering",
+      "room_number": "003",
+      "location_id": "lab-003",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "LAB_INCHARGE",
+      "image": "/images/staff/mech/ajmere.jpg"
+    },
+    {
+      "id": "fac-29",
+      "name": "Dr. Dinesh V. Lohar",
+      "designation": "Head of Department",
+      "department": "Mechanical Engineering",
+      "room_number": "027",
+      "location_id": "office-027",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "HOD",
+      "image": "/images/staff/mech/lohar sir.jpg"
+    },
+    {
+      "id": "fac-30",
+      "name": "Mr. Yogesh V. Khairnar",
+      "designation": "Lecturer",
+      "department": "Mechanical Engineering",
+      "room_number": "002",
+      "location_id": "lab-002",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "LAB_INCHARGE",
+      "image": "/images/staff/mech/khairnar.jpg"
+    },
+    {
+      "id": "fac-32",
+      "name": "Mr. Sanket Rajendra Vyavahare",
+      "designation": "Lecturer",
+      "department": "Civil Engineering",
+      "room_number": "B2",
+      "location_id": "lab-b2",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "B.E. Civil"
+      },
+      "staff_type": "LAB_INCHARGE",
+      "image": "/images/staff/civil/sanket vyavhare.jpg"
+    },
+    {
+      "id": "fac-37",
+      "name": "Dr.Mrs. Neeraja Prasad",
+      "designation": "Sr.Lecturer",
+      "department": "Science & Humanities",
+      "room_number": "204",
+      "location_id": "lab-204",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "M.A.(English), M. Phill (English), PhD",
+        "experience": "29 Years",
+        "area_of_interest": "Communication Skills,Soft Skills,English Literature,Personality Development",
+        "email": "gangaraju.nppoly@snjb.org"
+      },
+      "staff_type": "FACULTY",
+      "image": "/images/staff/science and humanities/Mrs.Prasad.jpg"
+    },
+    {
+      "id": "fac-38",
+      "name": "Mr. Hemant R. Metkar",
+      "designation": "Lecturer",
+      "department": "Science & Humanities",
+      "room_number": "203",
+      "location_id": "lab-203",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "M.Sc.(Physics)",
+        "experience": "23 Years",
+        "area_of_interest": "Physics",
+        "email": "metkar.hrpoly@snjb.org"
+      },
+      "staff_type": "FACULTY",
+      "image": "/images/staff/science and humanities/Mr.Metkar.jpg"
+    },
+    {
+      "id": "fac-39",
+      "name": "Mr. Pankaj J. Bafna",
+      "designation": "Lecturer",
+      "department": "Science & Humanities",
+      "room_number": "010",
+      "location_id": "lab-010",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "M.Sc. (Chemistry) B.Ed",
+        "experience": "18 Years",
+        "area_of_interest": "Chemistry",
+        "email": "bafna.pjpoly@snjb.org"
+      },
+      "staff_type": "FACULTY",
+      "image": "/images/staff/science and humanities/Mr.Bafna.jpg"
+    },
+    {
+      "id": "fac-40",
+      "name": "Mrs. Anjana S. Mali",
+      "designation": "Lecturer",
+      "department": "Science & Humanities",
+      "room_number": "201",
+      "location_id": "room-201",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "M.Sc.(Math)",
+        "experience": "19 Years",
+        "area_of_interest": "Mathematics",
+        "email": "mali.aspoly@snjb.org"
+      },
+      "staff_type": "FACULTY",
+      "image": "/images/staff/science and humanities/Mrs.Mali.jpg"
+    },
+    {
+      "id": "fac-41",
+      "name": "Mr. Atul J. Bhawsar",
+      "designation": "Lecturer",
+      "department": "Science & Humanities",
+      "room_number": "201",
+      "location_id": "room-201",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "M.Sc.(Math)",
+        "experience": "15 Years",
+        "area_of_interest": "Mathematics",
+        "email": "bhavsar.ajpoly@snjb.org"
+      },
+      "staff_type": "FACULTY",
+      "image": "/images/staff/science and humanities/Mr.Bhavsar.jpg"
+    },
+    {
+      "id": "fac-42",
+      "name": "Mr. Vikas S. Ghorpade",
+      "designation": "Lecturer",
+      "department": "Science & Humanities",
+      "room_number": "202",
+      "location_id": "room-202",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "M.Sc. (Math) ,BEd",
+        "experience": "4 Years",
+        "area_of_interest": "Mathematics",
+        "email": "ghorpade.vspoly@snjb.org"
+      },
+      "staff_type": "FACULTY",
+      "image": "/images/staff/science and humanities/Mr.Ghorpade.jpg"
+    },
+    {
+      "id": "fac-43",
+      "name": "Miss. Gayatri V. Mahajan",
+      "designation": "Lecturer",
+      "department": "Science & Humanities",
+      "room_number": "203",
+      "location_id": "lab-203",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "M.Sc. Physics",
+        "experience": "Fresher",
+        "area_of_interest": "Physics",
+        "email": "mahajan.gvpoly@snjb.org"
+      },
+      "staff_type": "FACULTY",
+      "image": "/images/staff/science and humanities/Ms.Mahajan.jpg"
+    },
+    {
+      "id": "fac-44",
+      "name": "Mr. Manoj D. Bhavsar",
+      "designation": "Technical Assistant/Staff",
+      "department": "Science & Humanities",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "B.Sc.(Physics) I.T.I., N.C.T.V.T.",
+        "email": "bhavsar.mdpoly@snjb.org"
+      },
+      "staff_type": "TECHNICIAN",
+      "image": "/images/staff/science and humanities/Mr. Manoj D. Bhavsar.jpg"
+    },
+    {
+      "id": "fac-45",
+      "name": "Mr. Nivrutti A. Sonawane",
+      "designation": "Lab Assistant",
+      "department": "Science & Humanities",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "B.Sc.(Chemistry)",
+        "experience": "15 Years",
+        "email": "sonawane.napoly@snjb.org"
+      },
+      "staff_type": "TECHNICIAN",
+      "image": "/images/staff/science and humanities/Mr.nivrutti Sonawane.jpg"
+    },
+    {
+      "id": "fac-46",
+      "name": "Mr. Nitin. V. Kulkarni",
+      "designation": "Attendant",
+      "department": "Science & Humanities",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "SUPPORT_STAFF",
+      "image": "/images/staff/science and humanities/Mr. nitin Kulkarni.jpg"
+    },
+    {
+      "id": "fac-47",
+      "name": "Mr. Sunil P. Bhosale",
+      "designation": "Peon",
+      "department": "Science & Humanities",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "SUPPORT_STAFF",
+      "image": "/images/staff/science and humanities/Mr. Bhosale.jpg"
+    },
+    {
+      "id": "fac-48",
+      "name": "Dr. Vishal A. Wankhede",
+      "designation": "Principal",
+      "department": "General Administration",
+      "room_number": "011",
+      "location_id": "office-011",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "ME (Electronics), PhD (Electronics)"
+      },
+      "staff_type": "PRINCIPAL",
+      "image": "/images/staff/admin office/principle.jpg"
+    },
+    {
+      "id": "fac-49",
+      "name": "Shri Kailash S. Kotwal",
+      "designation": "Jr. Clerk, Establishment Section",
+      "department": "General Administration",
+      "room_number": "012",
+      "location_id": "office-012",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "CLERK",
+      "image": "/images/staff/admin office/kailas kotwal.jpg"
+    },
+    {
+      "id": "fac-50",
+      "name": "Shri Ganesh B. Kumavat",
+      "designation": "Jr. Clerk, Library Section",
+      "department": "General Administration",
+      "room_number": "016",
+      "location_id": "room-library",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "CLERK",
+      "image": "/images/staff/admin office/ganesh kumawat.jpg"
+    },
+    {
+      "id": "fac-51",
+      "name": "Shri N.M. Ajmera",
+      "designation": "Jr. Clerk",
+      "department": "General Administration",
+      "room_number": "012",
+      "location_id": "office-012",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "CLERK",
+      "image": "/images/staff/admin office/Shri N.M. Ajmera.png"
+    },
+    {
+      "id": "fac-52",
+      "name": "Shri Mahindra G. Kardile",
+      "designation": "Jr. Clerk, Student Section",
+      "department": "General Administration",
+      "room_number": "023",
+      "location_id": "office-023",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "CLERK",
+      "image": "/images/staff/admin office/mahendra kardile.jpg"
+    },
+    {
+      "id": "fac-53",
+      "name": "Mr. Raj P. Goyal",
+      "designation": "Account Clerk, Account Section",
+      "department": "General Administration",
+      "room_number": "012",
+      "location_id": "office-012",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "CLERK",
+      "image": "/images/staff/admin office/raj goyal.jpg"
+    },
+    {
+      "id": "fac-54",
+      "name": "Miss Monali P. Dhamane",
+      "designation": "Jr. Clerk",
+      "department": "General Administration",
+      "room_number": "012",
+      "location_id": "office-012",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "CLERK",
+      "image": "/images/staff/admin office/monali dhamane.jpg"
+    },
+    {
+      "id": "fac-55",
+      "name": "Mr. Yogesh D. Bhure",
+      "designation": "Jr. Clerk Store",
+      "department": "General Administration",
+      "room_number": "208",
+      "location_id": "room-208",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "CLERK",
+      "image": "/images/staff/admin office/yogesh bhure.jpg"
+    },
+    {
+      "id": "fac-56",
+      "name": "Mr. Ajay B. Shinde",
+      "designation": "Jr. Clerk, Student Section",
+      "department": "General Administration",
+      "room_number": "023",
+      "location_id": "office-023",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "CLERK",
+      "image": "/images/staff/admin office/ajay shinde.jpg"
+    },
+    {
+      "id": "fac-57",
+      "name": "Mr. Mayur Shubhash Birari",
+      "designation": "Jr. Clerk",
+      "department": "General Administration",
+      "room_number": "012",
+      "location_id": "office-012",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "CLERK",
+      "image": "/images/staff/admin office/mayur birari.jpg"
+    },
+    {
+      "id": "fac-58",
+      "name": "Mr. Bhuwaneshwar H. Mahajan",
+      "designation": "Gardner/Mali",
+      "department": "General Administration",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "no"
+      },
+      "staff_type": "SUPPORT_STAFF",
+      "image": "/images/staff/admin office/bhuwaneshwar mahajan.jpg"
+    },
+    {
+      "id": "fac-59",
+      "name": "Mr. Dipak D. Sonar",
+      "designation": "Peon (Office)",
+      "department": "General Administration",
+      "room_number": "012",
+      "location_id": "office-012",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "SUPPORT_STAFF",
+      "image": "/images/staff/admin office/dipak sonar.jpg"
+    },
+    {
+      "id": "fac-60",
+      "name": "Mr. Narayan L. Chaudhari",
+      "designation": "Peon (Office)",
+      "department": "General Administration",
+      "room_number": "012",
+      "location_id": "office-012",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "SUPPORT_STAFF",
+      "image": "/images/staff/admin office/narayan chaudhari.jpg"
+    },
+    {
+      "id": "fac-61",
+      "name": "Mr. Rushikesh A. Ahirrao",
+      "designation": "Lecturer",
+      "department": "Civil Engineering",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "B.E(Civil)",
+        "experience": "01 Years"
+      },
+      "staff_type": "FACULTY",
+      "image": "/images/staff/civil/ahirrao sir ph.jpg"
+    },
+    {
+      "id": "fac-62",
+      "name": "Mr. Rajendra B. Bagul",
+      "designation": "Lab Assistant",
+      "department": "Civil Engineering",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "I.T.I., N.C.T.V.T."
+      },
+      "staff_type": "TECHNICIAN",
+      "image": "/images/staff/civil/bagul sir ph.jpg"
+    },
+    {
+      "id": "fac-63",
+      "name": "Mr. Kishor A. Dixit",
+      "designation": "Peon",
+      "department": "Civil Engineering",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "SUPPORT_STAFF",
+      "image": "/images/staff/civil/dixit ph_1.jpg"
+    },
+    {
+      "id": "fac-64",
+      "name": "Mr. Akshay M. Khairnar",
+      "designation": "Technical Assistant",
+      "department": "Civil Engineering",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "Diploma in Civil Engineering"
+      },
+      "staff_type": "TECHNICIAN",
+      "image": "/images/staff/civil/khairnar sir ph.jpg"
+    },
+    {
+      "id": "fac-65",
+      "name": "Mr. Ramesh R. Kotwal",
+      "designation": "Lecturer",
+      "department": "Civil Engineering",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "B.E(Civil)",
+        "experience": "02 Years"
+      },
+      "staff_type": "FACULTY",
+      "image": "/images/staff/civil/kotwal sir ph.jpg"
+    },
+    {
+      "id": "fac-66",
+      "name": "Mr. Nivrutti R. Savandre",
+      "designation": "Lecturer",
+      "department": "Civil Engineering",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "B.E Civil , ME (Structure Engineering) Pursuing",
+        "experience": "02 Years"
+      },
+      "staff_type": "FACULTY",
+      "image": "/images/staff/civil/savandre sir ph.jpg"
+    },
+    {
+      "id": "fac-67",
+      "name": "Shri. Santosh G. Shete",
+      "designation": "Peon",
+      "department": "Civil Engineering",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "SUPPORT_STAFF",
+      "image": "/images/staff/civil/santosh shete.jpg"
+    },
+    {
+      "id": "fac-68",
+      "name": "Mrs. Ankita P. Vakte",
+      "designation": "Lecturer",
+      "department": "Civil Engineering",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "B. E. Civil",
+        "experience": "02 Years"
+      },
+      "staff_type": "FACULTY",
+      "image": "/images/staff/civil/vakte mam ph.jpg"
+    },
+    {
+      "id": "fac-69",
+      "name": "Mr. Ganesh D. Bhure",
+      "designation": "Technical Assistant",
+      "department": "Civil Engineering",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "Diploma in Civil Engineering"
+      },
+      "staff_type": "TECHNICIAN",
+      "image": "/images/staff/civil/bhure sir ph.jpg"
+    },
+    {
+      "id": "fac-70",
+      "name": "Mr. Vishal Wankhede",
+      "designation": "Head Of Department",
+      "department": "Science & Humanities",
+      "room_number": "210",
+      "location_id": "office-210",
+      "metadata": {
+        "verified": "yes"
+      },
+      "image": "/images/staff/admin office/principle.jpg"
+    },
+    {
+      "id": "fac-yogita",
+      "name": "Mrs. Yogita Thakre",
+      "designation": "Lecturer",
+      "department": "Computer Technology",
+      "room_number": "128",
+      "location_id": "lab-128",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "FACULTY",
+      "image": "/images/staff/computer/yogita thakre.jpg"
+    },
+    {
+      "id": "fac-yojna",
+      "name": "Mrs. Yojana Dhiraj Aher",
+      "designation": "Lecturer",
+      "department": "Computer Technology",
+      "room_number": "131",
+      "location_id": "lab-131",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "FACULTY",
+      "image": "/images/staff/computer/Yojana .jpg"
+    },
+    {
+      "id": "fac-purva",
+      "name": "Ms. Purva S. Burse",
+      "designation": "Lecturer",
+      "department": "Computer Technology",
+      "room_number": "112",
+      "location_id": "lab-112",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "FACULTY",
+      "image": "/images/staff/computer/purva burse.jpeg"
+    },
+    {
+      "id": "fac-anita",
+      "name": "Mrs. Anita Chordiya",
+      "designation": "Lecturer",
+      "department": "Computer Technology",
+      "room_number": "112",
+      "location_id": "lab-112",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "FACULTY",
+      "image": "/images/staff/computer/anita chordiya.jpg"
+    },
+    {
+      "id": "fac-rushikesh",
+      "name": "Mr. Rushikesh Pawar",
+      "designation": "Lecturer",
+      "department": "Computer Technology",
+      "room_number": "129",
+      "location_id": "lab-129",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "FACULTY",
+      "image": "/images/staff/computer/rushikesh pawar.jpg"
+    },
+    {
+      "id": "fac-gunjal",
+      "name": "Mr. S. V. Gunjal",
+      "designation": "Technical Assistant",
+      "department": "Computer Technology",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "DCM",
+        "experience": "12 Years"
+      },
+      "staff_type": "TECHNICIAN",
+      "image": "/images/staff/computer/S.V.Gunjal.jpg"
+    },
+    {
+      "id": "fac-samiksha",
+      "name": "Ms. Samiksha P. Jadhav",
+      "designation": "Technical Assistant",
+      "department": "Computer Technology",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "DCM",
+        "email": "jadhav.sppoly@snjb.org"
+      },
+      "staff_type": "TECHNICIAN",
+      "image": "/images/staff/computer/samiksha jadhav.jpeg"
+    },
+    {
+      "id": "fac-yogita-kadam",
+      "name": "Ms. Yogita S. Kadam",
+      "designation": "Technical Assistant",
+      "department": "Computer Technology",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "DCM",
+        "email": "kadam.yspoly@snjb.org"
+      },
+      "staff_type": "TECHNICIAN",
+      "image": "/images/staff/computer/yogita kadam .jpg"
+    },
+    {
+      "id": "fac-kedarnath",
+      "name": "Mr. Kedarnath R. Deore",
+      "designation": "Peon",
+      "department": "Computer Technology",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "SUPPORT_STAFF",
+      "image": "/images/staff/computer/kedarnath deore.jpg"
+    },
+    {
+      "id": "fac-pranav",
+      "name": "Mr. Pranav N. Kulkarni",
+      "designation": "Peon",
+      "department": "Computer Technology",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "SUPPORT_STAFF",
+      "image": "/images/staff/computer/pranav kulkarni.png"
+    },
+    {
+      "id": "fac-vishal-jadhav",
+      "name": "Mr. Vishal S Jadhav",
+      "designation": "Peon",
+      "department": "Electronics & Telecommunication",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "ITI(Motor Mechanical)",
+        "experience": "8 months",
+        "area_of_interest": "Electronics Sector",
+        "email": "jadhavvspoly@snjb.org"
+      },
+      "staff_type": "SUPPORT_STAFF"
+    },
+    {
+      "id": "fac-kiran-jamdar",
+      "name": "Mr. Kiran Sanjay Jamdar",
+      "designation": "Technical Assistant",
+      "department": "Mechanical Engineering",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "DME",
+        "experience": "1 year",
+        "email": "jamdar.kspoly@snjb.org"
+      },
+      "staff_type": "TECHNICIAN"
+    },
+    {
+      "id": "fac-vs-mahajan",
+      "name": "Shri. V. S. Mahajan",
+      "designation": "Peon",
+      "department": "Mechanical Engineering",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes"
+      },
+      "staff_type": "SUPPORT_STAFF",
+      "image": "/images/staff/mech/mahajan.jpg"
+    },
+    {
+      "id": "fac-samadhan-kotwal",
+      "name": "Mr. Samadhan K. Kotwal",
+      "designation": "Peon",
+      "department": "Mechanical Engineering",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "12 th",
+        "email": "kotwal.skpoly@snjb.org"
+      },
+      "staff_type": "SUPPORT_STAFF"
+    },
+    {
+      "id": "fac-goba-shinde",
+      "name": "Dr. Goba D. Shinde",
+      "designation": "Sr. Lecturer",
+      "department": "Mechanical Engineering",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "M.E. (Machine Design), Ph.D (Mech.)",
+        "experience": "23 years"
+      },
+      "staff_type": "FACULTY",
+      "image": "/images/staff/mech/shinde sir.jpg"
+    },
+    {
+      "id": "fac-yogesh-kakuste",
+      "name": "Mr. Yogesh L. Kakuste",
+      "designation": "Sr. Lecturer",
+      "department": "Mechanical Engineering",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "M.E.(Machine Design); Ph.D. (Pursuing)",
+        "experience": "19 years"
+      },
+      "staff_type": "FACULTY",
+      "image": "/images/staff/mech/kakuste.jpg"
+    },
+    {
+      "id": "fac-mahesh-bhagwat",
+      "name": "Mr. Mahesh S. Bhagwat",
+      "designation": "Lecturer",
+      "department": "Mechanical Engineering",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "M.E.(Design Engineering)",
+        "experience": "5 years"
+      },
+      "staff_type": "FACULTY",
+      "image": "/images/staff/mech/bhagwat.jpg"
+    },
+    {
+      "id": "fac-kunal-sarode",
+      "name": "Mr. Kunal V. Sarode",
+      "designation": "Lecturer",
+      "department": "Mechanical Engineering",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "M.E. (Mechanical Design Engineering)",
+        "experience": "4 Years"
+      },
+      "staff_type": "FACULTY",
+      "image": "/images/staff/mech/sarode sir.jpg"
+    },
+    {
+      "id": "fac-sakshi-shinde",
+      "name": "Ms. Sakshi S. Shinde",
+      "designation": "Lecturer",
+      "department": "Mechanical Engineering",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "B.E.(Mechanical Engg.)",
+        "experience": "2.5 Years"
+      },
+      "staff_type": "FACULTY",
+      "image": "/images/staff/mech/shinde mam.jpg"
+    },
+    {
+      "id": "fac-kunal-holkar",
+      "name": "Mr. Kunal V. Holkar",
+      "designation": "Lecturer",
+      "department": "Mechanical Engineering",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "B.E. Mechanical"
+      },
+      "staff_type": "FACULTY",
+      "image": "/images/staff/mech/holkar.jpg"
+    },
+    {
+      "id": "fac-bhushan-dhanait",
+      "name": "Mr. Bhushan A. Dhanait",
+      "designation": "Lecturer",
+      "department": "Mechanical Engineering",
+      "room_number": "unknown",
+      "location_id": "unknown",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "B.E. Mechanical"
+      },
+      "staff_type": "FACULTY",
+      "image": "/images/staff/mech/dhanait sir 1.jpeg"
+    },
+    {
+      "id": "fac-samadhan-aher",
+      "name": "Mr. Samadhan S. Aher",
+      "designation": "Lecturer",
+      "department": "Computer Technology",
+      "room_number": "112",
+      "location_id": "lab-112",
+      "metadata": {
+        "verified": "yes",
+        "qualification": "BE(Computer)"
+      },
+      "staff_type": "FACULTY",
+      "image": "/images/staff/computer/samadhan aher.jpg"
+    }
+  ]
+}

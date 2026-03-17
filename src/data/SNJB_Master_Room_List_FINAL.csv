@@ -1,0 +1,62 @@
+Floor,Room Number,Room Name,Room Type,Department,Landmark Notes
+Ground,001,Classroom,CLASSROOM,Mechanical Engineering,Near Entrance
+Ground,002,CAD Lab / CAM Lab,LAB,Mechanical Engineering,Left Wing
+Ground,003,Thermal Engineering Lab,LAB,Mechanical Engineering,Left Wing
+Ground,004,RAC Lab,LAB,Mechanical Engineering,Near Passage
+Ground,006,Metrology and Quality Control Lab,LAB,Mechanical Engineering,Left Wing
+Ground,007,Theory of Mechanics Lab,LAB,Mechanical Engineering,Left Wing
+Ground,009,PHE Lab,LAB,Civil Engineering,Main Corridor
+Ground,010,Chemistry Lab,LAB,General,Main Corridor
+Ground,011,Principal Office,OFFICE,Administration,Central Area
+Ground,012,Administration Office,OFFICE,Administration,Between Chem Lab and CTSM
+Ground,013-A,CTSM Lab,LAB,Civil Engineering,Near Pantry
+Ground,013-B,Pantry,UTILITY,General,Near CTSM Lab
+Ground,015,Conference Room,OFFICE,Administration,Near Library
+Ground,016,Library,LIBRARY,General,Right Wing
+Ground,021,Bosch Lab,LAB,Mechanical Engineering,Right Wing
+Ground,022,SOM/MOS Lab,LAB,Mechanical Engineering,Right Wing
+Ground,023,Student Section Office,OFFICE,Administration,Near Waiting Hall
+Ground,023-A,Vice Principal Office,OFFICE,Administration,Inside Student Section
+Ground,023-B,TPO Office,OFFICE,Administration,Inside Student Section
+Ground,G-Wait,Waiting Hall,PASSAGE,General,Central Area
+Ground,028,Classroom,CLASSROOM,Mechanical Engineering,Left Wing
+Ground,029,Classroom,CLASSROOM,Mechanical Engineering,Left Wing
+Ground,013,HOD Civil Office,HOD_CABIN,Civil Engineering,Main Corridor
+Ground,027,HOD Mechanical Office,HOD_CABIN,Mechanical Engineering,Near Workshop
+First,101,Classroom,CLASSROOM,Computer Technology,Left Corridor
+First,103,Analog Electronics Lab,LAB,Electronics & Telecommunication,Left Corridor
+First,104,Measurement & Control Lab,LAB,Mechanical Engineering,Left Corridor
+First,106,Communication and Advanced Communication Lab,LAB,Electronics & Telecommunication,Left Corridor
+First,107,Digital & Microcontroller Lab,LAB,Electronics & Telecommunication,Left Corridor
+First,109,Electrical Lab,LAB,Electronics & Telecommunication,Main Corridor
+First,110,Classroom,CLASSROOM,Computer Technology,Main Corridor
+First,111,Classroom,CLASSROOM,Computer Technology,Main Corridor
+First,112,Hardware Lab,LAB,Computer Technology,Main Corridor
+First,115,Drawing Hall,CLASSROOM,Computer Technology,Right Corridor
+First,116,Classroom,CLASSROOM,Computer Technology,Right Corridor
+First,117,Classroom,CLASSROOM,Computer Technology,Right Corridor
+First,126,Microprocessor Lab,LAB,Computer Technology,Right Corridor
+First,127,Network & Internet Lab,LAB,Computer Technology,Right Corridor
+First,128,Digital & Unix Lab,LAB,Computer Technology,Right Corridor
+First,129,Basic Electronics Lab,LAB,Computer Technology,Right Corridor
+First,130,Software Testing Lab,LAB,Computer Technology,Left Corridor
+First,131,Programming Lab,LAB,Computer Technology,Left Corridor
+First,132,HOD Cabin,HOD_CABIN,Computer Technology,Near Lift
+First,133,HOD ENTC Office,HOD_CABIN,Electronics & Telecommunication,Near Staircase
+First,134,Classroom,CLASSROOM,Computer Technology,Left Wing
+First,135,Classroom,CLASSROOM,Computer Technology,Left Wing
+Second,201,Classroom,CLASSROOM,General,Left Wing
+Second,202,Classroom,CLASSROOM,General,Left Wing
+Second,203,Physics Lab,LAB,General,Left Wing
+Second,204,Language Lab,LAB,General,Left Wing
+Second,206,Computer Center,LAB,General,Top Wing
+Second,208,Store Room,STORE,General,Top Wing
+Second,211,Classroom,CLASSROOM,General,Right Wing
+Second,212,Classroom,CLASSROOM,General,Right Wing
+Third,301,Auditorium,AUDITORIUM,General,Main Area
+Third,303,Reading Room,UTILITY,General,Near Lobby
+Third,304,Medical Counseling,OFFICE,General,Near Lift
+Basement,B1,Classroom,CLASSROOM,Mechanical Engineering,Left Wing
+Basement,B2,AutoCAD Lab,LAB,Mechanical Engineering,Left Wing
+Basement,B5,Applied Mechanics Lab,LAB,Mechanical Engineering,Left Wing
+Basement,B4,Store Room,STORE,Mechanical Engineering,Near Lift

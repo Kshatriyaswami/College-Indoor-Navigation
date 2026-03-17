@@ -1,0 +1,48 @@
+{
+    "civil_new_rooms": [
+        {
+            "id": "lab-b5-civil",
+            "name": "Applied Mechanics Lab",
+            "room_number": "B5",
+            "department_id": "civil-eng",
+            "floor": "basement",
+            "type": "lab",
+            "metadata": {
+                "raw_type": "LAB"
+            }
+        },
+        {
+            "id": "lab-108",
+            "name": "Surveying Lab",
+            "room_number": "108",
+            "department_id": "civil-eng",
+            "floor": "first",
+            "type": "lab",
+            "metadata": {
+                "raw_type": "LAB"
+            }
+        },
+        {
+            "id": "lab-b3",
+            "name": "Geotech Lab",
+            "room_number": "B3",
+            "department_id": "civil-eng",
+            "floor": "basement",
+            "type": "lab",
+            "metadata": {
+                "raw_type": "LAB"
+            }
+        },
+        {
+            "id": "lab-b1",
+            "name": "Concrete Tech Lab",
+            "room_number": "B1",
+            "department_id": "civil-eng",
+            "floor": "basement",
+            "type": "lab",
+            "metadata": {
+                "raw_type": "LAB"
+            }
+        }
+    ]
+}

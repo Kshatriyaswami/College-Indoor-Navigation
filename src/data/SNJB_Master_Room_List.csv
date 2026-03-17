@@ -1,0 +1,28 @@
+Floor,Room Number,Room Name,Room Type,Department,Incharge Role,Incharge Name,Landmark Notes
+Ground,001,Classroom,CLASSROOM,Mechanical Engineering,,,Near Entrance
+Ground,002,CAD Lab,LAB,Mechanical Engineering,Lab Incharge,,Left Wing
+Ground,003,Thermal Engineering Lab,LAB,Mechanical Engineering,Lab Incharge,,Left Wing
+Ground,004,RAC Lab,LAB,Mechanical Engineering,Lab Incharge,,Near Passage
+Ground,010,Chemistry Lab,LAB,General,Lab Incharge,,Main Corridor
+Ground,011,Principal Office,OFFICE,Administration,Principal,,Central Area
+Ground,015,Conference Room,OFFICE,Administration,,,Near Library
+Ground,016,Library,LIBRARY,General,,,Right Wing
+Ground,021,Bosch Lab,LAB,Mechanical Engineering,Lab Incharge,,Right Wing
+Ground,022,Sommos Lab,LAB,Mechanical Engineering,Lab Incharge,,Right Wing
+First,101,Classroom,CLASSROOM,Computer Technology,,,Left Corridor
+First,103,Analog Electronics Lab,LAB,Computer Technology,Lab Incharge,,
+First,104,Measurement & Control Lab,LAB,Computer Technology,Lab Incharge,,
+First,106,Communication Lab,LAB,Computer Technology,Lab Incharge,,
+First,107,Digital & Microcontroller Lab,LAB,Computer Technology,Lab Incharge,,
+First,109,Electrical Lab,LAB,Computer Technology,Lab Incharge,,
+First,112,Hardware Lab,LAB,Computer Technology,Lab Incharge,,
+First,115,Drawing Hall,CLASSROOM,Computer Technology,,,
+First,126,Microprocessor Lab,LAB,Computer Technology,Lab Incharge,,
+First,127,Network & Internet Lab,LAB,Computer Technology,Lab Incharge,,
+First,128,Digital & Unix Lab,LAB,Computer Technology,Lab Incharge,,
+First,130,Software Testing Lab,LAB,Computer Technology,Lab Incharge,,
+First,131,Programming Lab,LAB,Computer Technology,Lab Incharge,,
+First,132,HOD Cabin,HOD_CABIN,Computer Technology,HOD,,
+Third,301,Auditorium,AUDITORIUM,General,,,
+Third,303,Reading Room,UTILITY,General,,,
+Third,304,Medical Counseling,OFFICE,General,,,

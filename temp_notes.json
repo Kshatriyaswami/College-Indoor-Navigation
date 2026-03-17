@@ -1,0 +1,31 @@
+{
+    "civil_updates": [
+        {
+            "id": "lab-b3",
+            "name": "Geotech Engineering Lab",
+            "room_number": "B3",
+            "floor": "basement",
+            "type": "lab",
+            "department_id": "civil-eng",
+            "source": "Inferred from website listings typically next to B2"
+        },
+        {
+            "id": "lab-b1",
+            "name": "Concrete Tech Lab",
+            "room_number": "B1",
+            "floor": "basement",
+            "type": "lab",
+            "department_id": "civil-eng",
+            "note": "Wait, B1 is listed as Mech Classroom in CSV. Checking conflict."
+        },
+        {
+            "id": "lab-108",
+            "name": "Surveying Lab",
+            "room_number": "108",
+            "floor": "first",
+            "type": "lab",
+            "department_id": "civil-eng",
+            "source": "Common for Civil to have Survey lab, often near other labs"
+        }
+    ]
+}

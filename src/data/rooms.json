@@ -1,0 +1,874 @@
+{
+  "rooms": [
+    {
+      "id": "room-edp",
+      "name": "EDP Cell",
+      "room_number": "unknown",
+      "department_id": "mech-eng",
+      "floor": "unknown",
+      "type": "office",
+      "svg_id": "room-edp",
+      "metadata": {
+        "raw_type": "OFFICE"
+      }
+    },
+    {
+      "id": "room-001",
+      "name": "Classroom",
+      "room_number": "001",
+      "department_id": "mech-eng",
+      "floor": "ground",
+      "type": "classroom",
+      "svg_id": "room-001",
+      "metadata": {
+        "raw_type": "CLASSROOM"
+      }
+    },
+    {
+      "id": "lab-002",
+      "name": "CAD Lab / CAM Lab",
+      "room_number": "002",
+      "department_id": "mech-eng",
+      "floor": "ground",
+      "type": "lab",
+      "svg_id": "lab-002",
+      "metadata": {
+        "raw_type": "LAB"
+      }
+    },
+    {
+      "id": "lab-003",
+      "name": "Thermal Engineering Lab",
+      "room_number": "003",
+      "department_id": "mech-eng",
+      "floor": "ground",
+      "type": "lab",
+      "svg_id": "lab-003",
+      "metadata": {
+        "raw_type": "LAB"
+      }
+    },
+    {
+      "id": "lab-004",
+      "name": "RAC Lab",
+      "room_number": "004",
+      "department_id": "mech-eng",
+      "floor": "ground",
+      "type": "lab",
+      "svg_id": "lab-004",
+      "metadata": {
+        "raw_type": "LAB"
+      }
+    },
+    {
+      "id": "lab-006",
+      "name": "Metrology and Quality Control Lab",
+      "room_number": "006",
+      "department_id": "mech-eng",
+      "floor": "ground",
+      "type": "lab",
+      "svg_id": "lab-006",
+      "metadata": {
+        "raw_type": "LAB"
+      }
+    },
+    {
+      "id": "lab-007",
+      "name": "Theory of Mechanics Lab",
+      "room_number": "007",
+      "department_id": "mech-eng",
+      "floor": "ground",
+      "type": "lab",
+      "svg_id": "lab-007",
+      "metadata": {
+        "raw_type": "LAB"
+      }
+    },
+    {
+      "id": "lab-009",
+      "name": "Environmental Engg. Lab",
+      "room_number": "009",
+      "department_id": "civil-eng",
+      "floor": "ground",
+      "type": "lab",
+      "svg_id": "lab-009",
+      "metadata": {
+        "raw_type": "LAB"
+      }
+    },
+    {
+      "id": "lab-010",
+      "name": "Chemistry Lab",
+      "room_number": "010",
+      "department_id": "sci-hum",
+      "floor": "ground",
+      "type": "lab",
+      "svg_id": "lab-010",
+      "metadata": {
+        "raw_type": "LAB"
+      }
+    },
+    {
+      "id": "office-011",
+      "name": "Principal Office",
+      "room_number": "011",
+      "department_id": "sci-hum",
+      "floor": "ground",
+      "type": "office",
+      "svg_id": "office-011",
+      "metadata": {
+        "raw_type": "OFFICE"
+      }
+    },
+    {
+      "id": "office-012",
+      "name": "Administration Office",
+      "room_number": "012",
+      "department_id": "admin-office",
+      "floor": "ground",
+      "type": "office",
+      "svg_id": "office-012",
+      "metadata": {
+        "raw_type": "OFFICE"
+      }
+    },
+    {
+      "id": "lab-013a",
+      "name": "CTSM & HEN Lab",
+      "room_number": "013-A",
+      "department_id": "civil-eng",
+      "floor": "ground",
+      "type": "lab",
+      "svg_id": "lab-013a",
+      "metadata": {
+        "raw_type": "LAB"
+      }
+    },
+    {
+      "id": "room-013b",
+      "name": "Pantry",
+      "room_number": "013-B",
+      "department_id": "common",
+      "floor": "ground",
+      "type": "utility",
+      "svg_id": "room-013b",
+      "metadata": {
+        "raw_type": "UTILITY"
+      }
+    },
+    {
+      "id": "office-015",
+      "name": "Conference Room",
+      "room_number": "015",
+      "department_id": "admin-office",
+      "floor": "ground",
+      "type": "office",
+      "svg_id": "office-015",
+      "metadata": {
+        "raw_type": "OFFICE"
+      }
+    },
+    {
+      "id": "room-library",
+      "name": "Library",
+      "room_number": "016",
+      "department_id": "common",
+      "floor": "ground",
+      "type": "amenity",
+      "svg_id": "room-library",
+      "metadata": {
+        "raw_type": "LIBRARY"
+      }
+    },
+    {
+      "id": "lab-021",
+      "name": "Bosch Lab",
+      "room_number": "021",
+      "department_id": "mech-eng",
+      "floor": "ground",
+      "type": "lab",
+      "svg_id": "lab-021",
+      "metadata": {
+        "raw_type": "LAB"
+      }
+    },
+    {
+      "id": "lab-022",
+      "name": "MOS & MRS Lab",
+      "room_number": "022",
+      "department_id": "civil-eng",
+      "floor": "ground",
+      "type": "lab",
+      "svg_id": "lab-022",
+      "metadata": {
+        "raw_type": "LAB"
+      }
+    },
+    {
+      "id": "office-023",
+      "name": "Student Section Office",
+      "room_number": "023",
+      "department_id": "admin-office",
+      "floor": "ground",
+      "type": "office",
+      "svg_id": "office-023",
+      "metadata": {
+        "raw_type": "OFFICE"
+      }
+    },
+    {
+      "id": "office-023a",
+      "name": "Vice Principal Office",
+      "room_number": "023-A",
+      "department_id": "admin-office",
+      "floor": "ground",
+      "type": "office",
+      "svg_id": "office-023a",
+      "metadata": {
+        "raw_type": "OFFICE"
+      }
+    },
+    {
+      "id": "office-023b",
+      "name": "TPO Office",
+      "room_number": "023-B",
+      "department_id": "admin-office",
+      "floor": "ground",
+      "type": "office",
+      "svg_id": "office-023b",
+      "metadata": {
+        "raw_type": "OFFICE"
+      }
+    },
+    {
+      "id": "room-gwait",
+      "name": "Waiting Hall",
+      "room_number": "G-Wait",
+      "department_id": "common",
+      "floor": "ground",
+      "type": "corridor",
+      "svg_id": "room-gwait",
+      "metadata": {
+        "raw_type": "PASSAGE"
+      }
+    },
+    {
+      "id": "room-028",
+      "name": "Classroom",
+      "room_number": "028",
+      "department_id": "mech-eng",
+      "floor": "ground",
+      "type": "classroom",
+      "svg_id": "room-028",
+      "metadata": {
+        "raw_type": "CLASSROOM"
+      }
+    },
+    {
+      "id": "room-029",
+      "name": "Classroom",
+      "room_number": "029",
+      "department_id": "mech-eng",
+      "floor": "ground",
+      "type": "classroom",
+      "svg_id": "room-029",
+      "metadata": {
+        "raw_type": "CLASSROOM"
+      }
+    },
+    {
+      "id": "office-013",
+      "name": "HOD Civil Office",
+      "room_number": "013",
+      "department_id": "civil-eng",
+      "floor": "ground",
+      "type": "office",
+      "svg_id": "office-013",
+      "metadata": {
+        "raw_type": "HOD_CABIN"
+      }
+    },
+    {
+      "id": "office-027",
+      "name": "HOD Mechanical Office",
+      "room_number": "027",
+      "department_id": "mech-eng",
+      "floor": "ground",
+      "type": "office",
+      "svg_id": "office-027",
+      "metadata": {
+        "raw_type": "HOD_CABIN"
+      }
+    },
+    {
+      "id": "room-101",
+      "name": "Classroom",
+      "room_number": "101",
+      "department_id": "entc-eng",
+      "floor": "first",
+      "type": "classroom",
+      "svg_id": "room-101",
+      "metadata": {
+        "raw_type": "CLASSROOM"
+      }
+    },
+    {
+      "id": "lab-103",
+      "name": "Analog Electronics Lab",
+      "room_number": "103",
+      "department_id": "entc-eng",
+      "floor": "first",
+      "type": "lab",
+      "svg_id": "lab-103",
+      "metadata": {
+        "raw_type": "LAB"
+      }
+    },
+    {
+      "id": "lab-104",
+      "name": "Measurement & Control Lab",
+      "room_number": "104",
+      "department_id": "mech-eng",
+      "floor": "first",
+      "type": "lab",
+      "svg_id": "lab-104",
+      "metadata": {
+        "raw_type": "LAB"
+      }
+    },
+    {
+      "id": "lab-106",
+      "name": "Communication and Advanced Communication Lab",
+      "room_number": "106",
+      "department_id": "entc-eng",
+      "floor": "first",
+      "type": "lab",
+      "svg_id": "lab-106",
+      "metadata": {
+        "raw_type": "LAB"
+      }
+    },
+    {
+      "id": "lab-107",
+      "name": "Digital & Microcontroller Lab",
+      "room_number": "107",
+      "department_id": "entc-eng",
+      "floor": "first",
+      "type": "lab",
+      "svg_id": "lab-107",
+      "metadata": {
+        "raw_type": "LAB"
+      }
+    },
+    {
+      "id": "lab-109",
+      "name": "Electrical Lab",
+      "room_number": "109",
+      "department_id": "entc-eng",
+      "floor": "first",
+      "type": "lab",
+      "svg_id": "lab-109",
+      "metadata": {
+        "raw_type": "LAB"
+      }
+    },
+    {
+      "id": "room-110",
+      "name": "Classroom",
+      "room_number": "110",
+      "department_id": "computer-eng",
+      "floor": "first",
+      "type": "classroom",
+      "svg_id": "room-110",
+      "metadata": {
+        "raw_type": "CLASSROOM"
+      }
+    },
+    {
+      "id": "room-111",
+      "name": "Classroom",
+      "room_number": "111",
+      "department_id": "computer-eng",
+      "floor": "first",
+      "type": "classroom",
+      "svg_id": "room-111",
+      "metadata": {
+        "raw_type": "CLASSROOM"
+      }
+    },
+    {
+      "id": "lab-112",
+      "name": "Hardware Lab",
+      "room_number": "112",
+      "department_id": "computer-eng",
+      "floor": "first",
+      "type": "lab",
+      "svg_id": "lab-112",
+      "metadata": {
+        "raw_type": "LAB"
+      }
+    },
+    {
+      "id": "room-115",
+      "name": "Drawing Hall",
+      "room_number": "115",
+      "department_id": "computer-eng",
+      "floor": "first",
+      "type": "classroom",
+      "svg_id": "room-115",
+      "metadata": {
+        "raw_type": "CLASSROOM"
+      }
+    },
+    {
+      "id": "room-116",
+      "name": "Classroom",
+      "room_number": "116",
+      "department_id": "computer-eng",
+      "floor": "first",
+      "type": "classroom",
+      "svg_id": "room-116",
+      "metadata": {
+        "raw_type": "CLASSROOM"
+      }
+    },
+    {
+      "id": "room-117",
+      "name": "Classroom",
+      "room_number": "117",
+      "department_id": "computer-eng",
+      "floor": "first",
+      "type": "classroom",
+      "svg_id": "room-117",
+      "metadata": {
+        "raw_type": "CLASSROOM"
+      }
+    },
+    {
+      "id": "lab-126",
+      "name": "Microprocessor Lab",
+      "room_number": "126",
+      "department_id": "computer-eng",
+      "floor": "first",
+      "type": "lab",
+      "svg_id": "lab-126",
+      "metadata": {
+        "raw_type": "LAB"
+      }
+    },
+    {
+      "id": "lab-127",
+      "name": "Network & Internet Lab",
+      "room_number": "127",
+      "department_id": "computer-eng",
+      "floor": "first",
+      "type": "lab",
+      "svg_id": "lab-127",
+      "metadata": {
+        "raw_type": "LAB"
+      }
+    },
+    {
+      "id": "lab-128",
+      "name": "Digital & Unix Lab",
+      "room_number": "128",
+      "department_id": "computer-eng",
+      "floor": "first",
+      "type": "lab",
+      "svg_id": "lab-128",
+      "metadata": {
+        "raw_type": "LAB"
+      }
+    },
+    {
+      "id": "lab-129",
+      "name": "Basic Electronics Lab",
+      "room_number": "129",
+      "department_id": "computer-eng",
+      "floor": "first",
+      "type": "lab",
+      "svg_id": "lab-129",
+      "metadata": {
+        "raw_type": "LAB"
+      }
+    },
+    {
+      "id": "lab-130",
+      "name": "Software Testing Lab",
+      "room_number": "130",
+      "department_id": "computer-eng",
+      "floor": "first",
+      "type": "lab",
+      "svg_id": "lab-130",
+      "metadata": {
+        "raw_type": "LAB"
+      }
+    },
+    {
+      "id": "lab-131",
+      "name": "Programming Lab",
+      "room_number": "131",
+      "department_id": "computer-eng",
+      "floor": "first",
+      "type": "lab",
+      "svg_id": "lab-131",
+      "metadata": {
+        "raw_type": "LAB"
+      }
+    },
+    {
+      "id": "office-132",
+      "name": "HOD Cabin",
+      "room_number": "132",
+      "department_id": "computer-eng",
+      "floor": "first",
+      "type": "office",
+      "svg_id": "office-132",
+      "metadata": {
+        "raw_type": "HOD_CABIN"
+      }
+    },
+    {
+      "id": "office-133",
+      "name": "HOD ENTC Office",
+      "room_number": "133",
+      "department_id": "entc-eng",
+      "floor": "first",
+      "type": "office",
+      "svg_id": "office-133",
+      "metadata": {
+        "raw_type": "HOD_CABIN"
+      }
+    },
+    {
+      "id": "room-134",
+      "name": "Classroom",
+      "room_number": "134",
+      "department_id": "entc-eng",
+      "floor": "first",
+      "type": "classroom",
+      "svg_id": "room-134",
+      "metadata": {
+        "raw_type": "CLASSROOM"
+      }
+    },
+    {
+      "id": "room-135",
+      "name": "Classroom",
+      "room_number": "135",
+      "department_id": "entc-eng",
+      "floor": "first",
+      "type": "classroom",
+      "svg_id": "room-135",
+      "metadata": {
+        "raw_type": "CLASSROOM"
+      }
+    },
+    {
+      "id": "room-201",
+      "name": "Classroom",
+      "room_number": "201",
+      "department_id": "sci-hum",
+      "floor": "second",
+      "type": "classroom",
+      "svg_id": "room-201",
+      "metadata": {
+        "raw_type": "CLASSROOM"
+      }
+    },
+    {
+      "id": "room-202",
+      "name": "Classroom",
+      "room_number": "202",
+      "department_id": "sci-hum",
+      "floor": "second",
+      "type": "classroom",
+      "svg_id": "room-202",
+      "metadata": {
+        "raw_type": "CLASSROOM"
+      }
+    },
+    {
+      "id": "lab-203",
+      "name": "Physics Lab",
+      "room_number": "203",
+      "department_id": "sci-hum",
+      "floor": "second",
+      "type": "lab",
+      "svg_id": "lab-203",
+      "metadata": {
+        "raw_type": "LAB"
+      }
+    },
+    {
+      "id": "lab-204",
+      "name": "Language Lab",
+      "room_number": "204",
+      "department_id": "sci-hum",
+      "floor": "second",
+      "type": "lab",
+      "svg_id": "lab-204",
+      "metadata": {
+        "raw_type": "LAB"
+      }
+    },
+    {
+      "id": "room-208",
+      "name": "Store Room",
+      "room_number": "208",
+      "department_id": "common",
+      "floor": "second",
+      "type": "utility",
+      "svg_id": "room-208",
+      "metadata": {
+        "raw_type": "STORE"
+      }
+    },
+    {
+      "id": "room-211",
+      "name": "Classroom",
+      "room_number": "211",
+      "department_id": "sci-hum",
+      "floor": "second",
+      "type": "classroom",
+      "svg_id": "room-211",
+      "metadata": {
+        "raw_type": "CLASSROOM"
+      }
+    },
+    {
+      "id": "room-212",
+      "name": "Classroom",
+      "room_number": "212",
+      "department_id": "sci-hum",
+      "floor": "second",
+      "type": "classroom",
+      "svg_id": "room-212",
+      "metadata": {
+        "raw_type": "CLASSROOM"
+      }
+    },
+    {
+      "id": "auditorium-301",
+      "name": "Auditorium",
+      "room_number": "301",
+      "department_id": "common",
+      "floor": "third",
+      "type": "amenity",
+      "svg_id": "auditorium-301",
+      "metadata": {
+        "raw_type": "AUDITORIUM"
+      }
+    },
+    {
+      "id": "room-303",
+      "name": "Reading Room",
+      "room_number": "303",
+      "department_id": "common",
+      "floor": "third",
+      "type": "utility",
+      "svg_id": "room-303",
+      "metadata": {
+        "raw_type": "UTILITY"
+      }
+    },
+    {
+      "id": "office-304",
+      "name": "Medical Counseling",
+      "room_number": "304",
+      "department_id": "common",
+      "floor": "third",
+      "type": "office",
+      "svg_id": "office-304",
+      "metadata": {
+        "raw_type": "OFFICE"
+      }
+    },
+    {
+      "id": "room-b1",
+      "name": "Classroom",
+      "room_number": "B1",
+      "department_id": "mech-eng",
+      "floor": "basement",
+      "type": "classroom",
+      "svg_id": "room-b1",
+      "metadata": {
+        "raw_type": "CLASSROOM"
+      }
+    },
+    {
+      "id": "lab-b2",
+      "name": "AutoCAD Lab",
+      "room_number": "B2",
+      "department_id": "civil-eng",
+      "floor": "basement",
+      "type": "lab",
+      "svg_id": "lab-b2",
+      "metadata": {
+        "raw_type": "LAB"
+      }
+    },
+    {
+      "id": "lab-b5",
+      "name": "Applied Mechanics Lab",
+      "room_number": "B5",
+      "department_id": "civil-eng",
+      "floor": "basement",
+      "type": "lab",
+      "svg_id": "lab-b5",
+      "metadata": {
+        "raw_type": "LAB"
+      }
+    },
+    {
+      "id": "room-b4",
+      "name": "Store Room",
+      "room_number": "B4",
+      "department_id": "mech-eng",
+      "floor": "basement",
+      "type": "utility",
+      "svg_id": "room-b4",
+      "metadata": {
+        "raw_type": "STORE"
+      }
+    },
+    {
+      "id": "office-206a",
+      "name": "Prasanna Nikam Cabin (206)",
+      "room_number": "206-A",
+      "department_id": "computer-eng",
+      "floor": "second",
+      "type": "office",
+      "svg_id": "room-206",
+      "metadata": {
+        "raw_type": "OFFICE",
+        "note": "Wall to toilet"
+      }
+    },
+    {
+      "id": "office-206b",
+      "name": "V. Patil Cabin (206)",
+      "room_number": "206-B",
+      "department_id": "computer-eng",
+      "floor": "second",
+      "type": "office",
+      "svg_id": "room-206",
+      "metadata": {
+        "raw_type": "OFFICE",
+        "note": "Wall to store"
+      }
+    },
+    {
+      "id": "office-209",
+      "name": "Faculty Room",
+      "room_number": "209",
+      "department_id": "computer-eng",
+      "floor": "second",
+      "type": "office",
+      "svg_id": "office-209",
+      "metadata": {
+        "raw_type": "OFFICE",
+        "dimensions": "3.56 x 7.44"
+      }
+    },
+    {
+      "id": "office-210",
+      "name": "F.Y. Coordinator",
+      "room_number": "210",
+      "department_id": "sci-hum",
+      "floor": "second",
+      "type": "office",
+      "svg_id": "office-210",
+      "metadata": {
+        "raw_type": "OFFICE",
+        "dimensions": "4.86 x 3.83"
+      }
+    },
+    {
+      "id": "room-200",
+      "name": "Computer Center",
+      "room_number": "200",
+      "department_id": "computer-eng",
+      "floor": "second",
+      "type": "lab",
+      "svg_id": "room-200",
+      "metadata": {
+        "raw_type": "LAB",
+        "dimensions": "7.04 x 8.35"
+      }
+    },
+    {
+      "id": "room-200b",
+      "name": "Computer Center (B)",
+      "room_number": "200",
+      "department_id": "computer-eng",
+      "floor": "second",
+      "type": "lab",
+      "svg_id": "room-200b",
+      "metadata": {
+        "raw_type": "LAB",
+        "dimensions": "7.04 x 8.35"
+      }
+    },
+    {
+      "id": "lab-024",
+      "name": "Surveying Lab",
+      "room_number": "024",
+      "department_id": "civil-eng",
+      "floor": "ground",
+      "type": "lab",
+      "svg_id": "lab-024",
+      "metadata": {
+        "raw_type": "LAB"
+      }
+    },
+    {
+      "id": "lab-014b",
+      "name": "Hydraulics Lab",
+      "room_number": "014-B",
+      "department_id": "civil-eng",
+      "floor": "ground",
+      "type": "lab",
+      "svg_id": "lab-014b",
+      "metadata": {
+        "raw_type": "LAB"
+      }
+    },
+    {
+      "id": "room-ce01",
+      "name": "Classroom CE-01",
+      "room_number": "CE-01",
+      "department_id": "civil-eng",
+      "floor": "basement",
+      "type": "classroom",
+      "svg_id": "room-ce01",
+      "metadata": {
+        "raw_type": "CLASSROOM"
+      }
+    },
+    {
+      "id": "room-ce03",
+      "name": "Classroom CE-03",
+      "room_number": "CE-03",
+      "department_id": "civil-eng",
+      "floor": "basement",
+      "type": "classroom",
+      "svg_id": "room-ce03",
+      "metadata": {
+        "raw_type": "CLASSROOM"
+      }
+    },
+    {
+      "id": "room-sc02",
+      "name": "Classroom SC-02",
+      "room_number": "SC-02",
+      "department_id": "civil-eng",
+      "floor": "second",
+      "type": "classroom",
+      "svg_id": "room-sc02",
+      "metadata": {
+        "raw_type": "CLASSROOM"
+      }
+    }
+  ]
+}

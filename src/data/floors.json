@@ -1,0 +1,29 @@
+{
+  "floors": [
+    {
+      "id": "basement",
+      "name": "Basement Floor",
+      "shortName": "B"
+    },
+    {
+      "id": "ground",
+      "name": "Ground Floor",
+      "shortName": "G"
+    },
+    {
+      "id": "first",
+      "name": "First Floor",
+      "shortName": "1"
+    },
+    {
+      "id": "second",
+      "name": "Second Floor",
+      "shortName": "2"
+    },
+    {
+      "id": "third",
+      "name": "Third Floor",
+      "shortName": "3"
+    }
+  ]
+}

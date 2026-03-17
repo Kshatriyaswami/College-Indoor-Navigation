@@ -1,0 +1,574 @@
+{
+  "edges": [
+    {
+      "from": "node-g-stair",
+      "to": "node-f1-stair",
+      "weight": 2.0
+    },
+    {
+      "from": "node-f1-stair",
+      "to": "node-f2-stair",
+      "weight": 2.0
+    },
+    {
+      "from": "node-f2-stair",
+      "to": "node-f3-stair",
+      "weight": 2.0
+    },
+    {
+      "from": "node-g-cor-side",
+      "to": "node-g-stair",
+      "weight": 1.0
+    },
+    {
+      "from": "node-f1-cor-side",
+      "to": "node-f1-stair",
+      "weight": 1.0
+    },
+    {
+      "from": "node-f2-cor-side",
+      "to": "node-f2-stair",
+      "weight": 1.0
+    },
+    {
+      "from": "node-f3-cor-main",
+      "to": "node-f3-stair",
+      "weight": 1.0
+    },
+    {
+      "from": "node-b-lift",
+      "to": "node-g-lift",
+      "weight": 10.0
+    },
+    {
+      "from": "node-g-cor-side",
+      "to": "node-g-cor-side",
+      "weight": 1.0
+    },
+    {
+      "from": "node-g-cor-side",
+      "to": "node-g-cor-side",
+      "weight": 1.0
+    },
+    {
+      "from": "node-g-cor-side",
+      "to": "node-f1-cor-side",
+      "weight": 1.0
+    },
+    {
+      "from": "node-g-lift",
+      "to": "node-f1-lift",
+      "weight": 10.0
+    },
+    {
+      "from": "node-f1-lift",
+      "to": "node-f2-lift",
+      "weight": 10.0
+    },
+    {
+      "from": "node-f2-lift",
+      "to": "node-f3-lift",
+      "weight": 10.0
+    },
+    {
+      "from": "node-b-ent-main",
+      "to": "node-b-cor-main",
+      "weight": 1.0
+    },
+    {
+      "from": "node-b-cor-main",
+      "to": "node-b-lift",
+      "weight": 1.0
+    },
+    {
+      "from": "node-g-cor-main",
+      "to": "node-g-cor-side",
+      "weight": 1.0
+    },
+    {
+      "from": "node-g-cor-side",
+      "to": "node-g-lift",
+      "weight": 1.0
+    },
+    {
+      "from": "node-g-cor-side",
+      "to": "room-001",
+      "weight": 1.0
+    },
+    {
+      "from": "node-g-cor-side",
+      "to": "lab-002",
+      "weight": 1.0
+    },
+    {
+      "from": "node-g-cor-side",
+      "to": "lab-003",
+      "weight": 1.0
+    },
+    {
+      "from": "node-g-cor-side",
+      "to": "lab-004",
+      "weight": 1.0
+    },
+    {
+      "from": "lab-007",
+      "to": "node-g-cor-left",
+      "weight": 1.0
+    },
+    {
+      "from": "node-g-cor-main",
+      "to": "lab-009",
+      "weight": 1.0
+    },
+    {
+      "from": "node-g-cor-main",
+      "to": "lab-010",
+      "weight": 1.0
+    },
+    {
+      "from": "lab-022",
+      "to": "node-g-cor-right",
+      "weight": 1.0
+    },
+    {
+      "from": "room-library",
+      "to": "node-g-cor-right",
+      "weight": 1.0
+    },
+    {
+      "from": "node-f1-cor-main",
+      "to": "node-f1-cor-side",
+      "weight": 1.0
+    },
+    {
+      "from": "node-f1-cor-side",
+      "to": "node-f1-lift",
+      "weight": 1.0
+    },
+    {
+      "from": "node-f1-cor-side",
+      "to": "room-101",
+      "weight": 1.0
+    },
+    {
+      "from": "node-f1-cor-side",
+      "to": "lab-103",
+      "weight": 1.0
+    },
+    {
+      "from": "node-f1-cor-side",
+      "to": "lab-104",
+      "weight": 1.0
+    },
+    {
+      "from": "node-f1-cor-side",
+      "to": "lab-106",
+      "weight": 1.0
+    },
+    {
+      "from": "node-f1-cor-side",
+      "to": "lab-107",
+      "weight": 1.0
+    },
+    {
+      "from": "room-115",
+      "to": "node-f1-cor-right",
+      "weight": 1.0
+    },
+    {
+      "from": "node-f1-cor-main",
+      "to": "room-116",
+      "weight": 1.0
+    },
+    {
+      "from": "node-f1-cor-main",
+      "to": "lab-109",
+      "weight": 1.0
+    },
+    {
+      "from": "node-f1-cor-side",
+      "to": "room-111",
+      "weight": 1.0
+    },
+    {
+      "from": "node-f1-cor-side",
+      "to": "lab-112",
+      "weight": 1.0
+    },
+    {
+      "from": "node-f1-cor-side",
+      "to": "room-117",
+      "weight": 1.0
+    },
+    {
+      "from": "lab-126",
+      "to": "node-f1-cor-right",
+      "weight": 1.0
+    },
+    {
+      "from": "lab-127",
+      "to": "node-f1-cor-right",
+      "weight": 1.0
+    },
+    {
+      "from": "lab-128",
+      "to": "node-f1-cor-right",
+      "weight": 1.0
+    },
+    {
+      "from": "lab-129",
+      "to": "node-f1-cor-right",
+      "weight": 1.0
+    },
+    {
+      "from": "lab-130",
+      "to": "node-f1-cor-left",
+      "weight": 1.0
+    },
+    {
+      "from": "lab-131",
+      "to": "node-f1-cor-left",
+      "weight": 1.0
+    },
+    {
+      "from": "node-f1-cor-main",
+      "to": "office-132",
+      "weight": 1.0
+    },
+    {
+      "from": "node-f1-cor-main",
+      "to": "office-133",
+      "weight": 1.0
+    },
+    {
+      "from": "node-f2-cor-main",
+      "to": "node-f2-cor-side",
+      "weight": 1.0
+    },
+    {
+      "from": "node-f2-cor-side",
+      "to": "node-f2-lift",
+      "weight": 1.0
+    },
+    {
+      "from": "node-f2-cor-side",
+      "to": "room-201",
+      "weight": 1.0
+    },
+    {
+      "from": "node-f2-cor-side",
+      "to": "room-202",
+      "weight": 1.0
+    },
+    {
+      "from": "node-f2-cor-side",
+      "to": "lab-203",
+      "weight": 1.0
+    },
+    {
+      "from": "node-f2-cor-main",
+      "to": "lab-204",
+      "weight": 1.0
+    },
+    {
+      "from": "node-f2-cor-main",
+      "to": "room-211",
+      "weight": 1.0
+    },
+    {
+      "from": "node-f2-cor-main",
+      "to": "room-212",
+      "weight": 1.0
+    },
+    {
+      "from": "node-f2-cor-main",
+      "to": "room-208",
+      "weight": 1.0
+    },
+    {
+      "from": "node-f3-cor-main",
+      "to": "node-f3-lift",
+      "weight": 1.0
+    },
+    {
+      "from": "node-f3-cor-main",
+      "to": "auditorium-301",
+      "weight": 1.0
+    },
+    {
+      "from": "node-f3-cor-main",
+      "to": "office-304",
+      "weight": 1.0
+    },
+    {
+      "from": "node-f3-cor-main",
+      "to": "room-303",
+      "weight": 1.0
+    },
+    {
+      "from": "node-g-ent-main",
+      "to": "node-g-cor-main",
+      "weight": 2
+    },
+    {
+      "from": "node-g-lift",
+      "to": "node-g-cor-main",
+      "weight": 2
+    },
+    {
+      "from": "node-f1-lift",
+      "to": "node-f1-cor-main",
+      "weight": 2
+    },
+    {
+      "from": "node-f2-lift",
+      "to": "node-f2-cor-main",
+      "weight": 2
+    },
+    {
+      "from": "office-011",
+      "to": "node-g-cor-main",
+      "weight": 3
+    },
+    {
+      "from": "office-015",
+      "to": "node-g-cor-main",
+      "weight": 4
+    },
+    {
+      "from": "room-library",
+      "to": "node-g-cor-side",
+      "weight": 4
+    },
+    {
+      "from": "office-133",
+      "to": "node-f1-cor-side",
+      "weight": 3
+    },
+    {
+      "from": "node-g-cor-main",
+      "to": "corridor-gwait",
+      "weight": 3
+    },
+    {
+      "from": "corridor-gwait",
+      "to": "office-023",
+      "weight": 2
+    },
+    {
+      "from": "office-023",
+      "to": "office-023a",
+      "weight": 2
+    },
+    {
+      "from": "office-023",
+      "to": "office-023b",
+      "weight": 2
+    },
+    {
+      "from": "corridor-gwait",
+      "to": "lab-022",
+      "weight": 3
+    },
+    {
+      "from": "node-g-cor-main",
+      "to": "office-012",
+      "weight": 4
+    },
+    {
+      "from": "node-g-cor-main",
+      "to": "lab-013a",
+      "weight": 4
+    },
+    {
+      "from": "lab-013a",
+      "to": "utility-013b",
+      "weight": 2
+    },
+    {
+      "from": "room-gwait",
+      "to": "node-g-cor-main",
+      "weight": 5
+    },
+    {
+      "from": "office-023",
+      "to": "room-gwait",
+      "weight": 5
+    },
+    {
+      "from": "lab-022",
+      "to": "room-gwait",
+      "weight": 5
+    },
+    {
+      "from": "room-013b",
+      "to": "lab-013a",
+      "weight": 5
+    },
+    {
+      "from": "office-013",
+      "to": "node-g-cor-main",
+      "weight": 5
+    },
+    {
+      "from": "office-027",
+      "to": "node-g-cor-main",
+      "weight": 5
+    },
+    {
+      "from": "lab-006",
+      "to": "node-g-cor-side",
+      "weight": 5
+    },
+    {
+      "from": "lab-007",
+      "to": "node-g-cor-side",
+      "weight": 5
+    },
+    {
+      "from": "lab-021",
+      "to": "node-g-cor-side",
+      "weight": 5
+    },
+    {
+      "from": "lab-112",
+      "to": "node-f1-cor-main",
+      "weight": 5
+    },
+    {
+      "from": "room-028",
+      "to": "node-g-cor-side",
+      "weight": 5
+    },
+    {
+      "from": "room-029",
+      "to": "node-g-cor-side",
+      "weight": 5
+    },
+    {
+      "from": "room-b1",
+      "to": "node-b-cor-main",
+      "weight": 5
+    },
+    {
+      "from": "lab-b2",
+      "to": "node-b-cor-main",
+      "weight": 5
+    },
+    {
+      "from": "lab-b5",
+      "to": "node-b-cor-main",
+      "weight": 5
+    },
+    {
+      "from": "room-110",
+      "to": "node-f1-cor-main",
+      "weight": 5
+    },
+    {
+      "from": "room-111",
+      "to": "node-f1-cor-main",
+      "weight": 5
+    },
+    {
+      "from": "node-g-cor-left",
+      "to": "node-g-cor-main",
+      "weight": 15
+    },
+    {
+      "from": "node-g-cor-main",
+      "to": "node-g-cor-right",
+      "weight": 15
+    },
+    {
+      "from": "node-g-cor-left",
+      "to": "node-g-cor-side",
+      "weight": 10
+    },
+    {
+      "from": "node-f1-cor-left",
+      "to": "node-f1-cor-main",
+      "weight": 15
+    },
+    {
+      "from": "node-f1-cor-main",
+      "to": "node-f1-cor-right",
+      "weight": 15
+    },
+    {
+      "from": "office-206a",
+      "to": "node-f2-cor-main",
+      "weight": 1.0
+    },
+    {
+      "from": "office-206b",
+      "to": "node-f2-cor-main",
+      "weight": 1.0
+    },
+    {
+      "from": "room-200",
+      "to": "node-f2-cor-main",
+      "weight": 1.0
+    },
+    {
+      "from": "room-200b",
+      "to": "node-f2-cor-main",
+      "weight": 1.0
+    },
+    {
+      "from": "office-209",
+      "to": "node-f2-cor-main",
+      "weight": 1.0
+    },
+    {
+      "from": "office-210",
+      "to": "node-f2-cor-main",
+      "weight": 1.0
+    },
+    {
+      "from": "lab-b3",
+      "to": "node-b-cor-main",
+      "weight": 1.0
+    },
+    {
+      "from": "room-b4",
+      "to": "node-b-cor-main",
+      "weight": 1.0
+    },
+    {
+      "from": "room-102",
+      "to": "node-f1-cor-side",
+      "weight": 1.0
+    },
+    {
+      "from": "room-105",
+      "to": "node-f1-cor-side",
+      "weight": 1.0
+    },
+    {
+      "from": "lab-108",
+      "to": "node-f1-cor-side",
+      "weight": 1.0
+    },
+    {
+      "from": "room-005",
+      "to": "node-g-cor-side",
+      "weight": 1.0
+    },
+    {
+      "from": "room-008",
+      "to": "node-g-cor-side",
+      "weight": 1.0
+    },
+    {
+      "from": "room-134",
+      "to": "node-f1-cor-left",
+      "weight": 1.0
+    },
+    {
+      "from": "room-135",
+      "to": "node-f1-cor-left",
+      "weight": 1.0
+    }
+  ]
+}

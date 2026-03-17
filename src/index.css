@@ -1,0 +1,245 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* LIGHT MODE */
+    /* Primary Background: #F4F8FF */
+    --background: 218 100% 98%;
+    /* Text Primary: #0B1A33 */
+    --foreground: 218 65% 12%;
+
+    /* Card: #FFFFFF */
+    --card: 0 0% 100%;
+    --card-foreground: 218 65% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 218 65% 12%;
+
+    /* Primary (Active Route): #2563EB */
+    --primary: 221 83% 53%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary Background: #E8F0FF */
+    --secondary: 219 100% 96%;
+    --secondary-foreground: 224 64% 33%;
+
+    /* Muted Text: #4B6EA8 */
+    --muted: 219 100% 96%;
+    --muted-foreground: 217 39% 48%;
+
+    /* Divider/Border: #D6E2F5 */
+    --accent: 217 56% 90%;
+    --accent-foreground: 224 64% 33%;
+
+    /* Error: #DC2626 */
+    --destructive: 354 71% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 217 56% 90%;
+    --input: 217 56% 90%;
+    --ring: 221 83% 53%;
+    --radius: 1rem;
+
+    /* Success: #3B82F6 */
+    --success: 217 91% 60%;
+    --success-foreground: 0 0% 100%;
+
+    /* Map Background: #EDF3FF */
+    --map-background: 220 100% 96%;
+
+    /* Sidebar */
+    --sidebar-background: 218 100% 98%;
+    --sidebar-foreground: 218 65% 12%;
+    --sidebar-primary: 221 83% 53%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 219 100% 96%;
+    --sidebar-accent-foreground: 224 64% 33%;
+    --sidebar-border: 217 56% 90%;
+    --sidebar-ring: 221 83% 53%;
+  }
+
+  .dark {
+    /* DARK MODE */
+    /* Primary Background: #0B1A33 */
+    --background: 218 65% 12%;
+    /* Text Primary: #EAF2FF */
+    --foreground: 217 100% 96%;
+
+    /* Card: #162D5A */
+    --card: 220 61% 22%;
+    --card-foreground: 217 100% 96%;
+
+    --popover: 220 61% 22%;
+    --popover-foreground: 217 100% 96%;
+
+    /* Active Route: #4DA3FF */
+    --primary: 211 100% 65%;
+    --primary-foreground: 218 65% 12%;
+
+    /* Secondary Background: #102247 */
+    --secondary: 220 63% 17%;
+    --secondary-foreground: 221 100% 88%;
+
+    /* Muted Text: #8FA8D6 */
+    --muted: 220 63% 17%;
+    --muted-foreground: 219 46% 70%;
+
+    /* Divider: #2A4472 */
+    --accent: 218 46% 31%;
+    --accent-foreground: 217 100% 96%;
+
+    /* Error: #FF6B6B */
+    --destructive: 0 100% 71%;
+    --destructive-foreground: 218 65% 12%;
+
+    --border: 218 46% 31%;
+    --input: 218 46% 31%;
+    --ring: 211 100% 65%;
+
+    /* Success: #6FAFFF */
+    --success: 213 100% 72%;
+    --success-foreground: 218 65% 12%;
+
+    /* Map Background: #08142B */
+    --map-background: 219 68% 10%;
+
+    /* Sidebar */
+    --sidebar-background: 218 65% 12%;
+    --sidebar-foreground: 217 100% 96%;
+    --sidebar-primary: 211 100% 65%;
+    --sidebar-primary-foreground: 218 65% 12%;
+    --sidebar-accent: 220 63% 17%;
+    --sidebar-accent-foreground: 217 100% 96%;
+    --sidebar-border: 218 46% 31%;
+    --sidebar-ring: 211 100% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-mono antialiased transition-colors duration-300;
+  }
+}
+
+@layer utilities {
+  .bg-map-background {
+    background-color: hsl(var(--map-background));
+  }
+
+  .nav-card {
+    @apply bg-card/90 backdrop-blur-md rounded-2xl border border-white/10 p-6 shadow-xl transition-all duration-300;
+  }
+
+  .nav-card:hover {
+    @apply shadow-2xl border-primary/40 translate-y-[-2px];
+  }
+
+  .step-card {
+    @apply bg-card/60 backdrop-blur-sm rounded-xl border border-white/5 p-5 shadow-sm transition-all duration-300;
+  }
+
+  .step-card-active {
+    @apply bg-primary/10 border-primary shadow-lg shadow-primary/20;
+  }
+
+  .floor-badge {
+    @apply inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-sm font-medium bg-secondary text-secondary-foreground border border-white/5;
+  }
+
+  .search-input {
+    @apply w-full px-4 py-3 rounded-xl border-2 border-border bg-card/60 backdrop-blur-sm text-foreground placeholder:text-muted-foreground focus:border-primary focus:ring-4 focus:ring-primary/20 focus:outline-none transition-all duration-300;
+  }
+
+  /* --- MAP SPECIFIC STYLES --- */
+  .floor-map-svg {
+    @apply w-full h-full;
+  }
+
+  .floor-map-svg svg {
+    @apply w-full h-full;
+  }
+
+  /* Active Route Styling */
+  .floor-map-svg .active-route {
+    stroke: hsl(var(--primary)) !important;
+    stroke-width: 4px !important;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    filter: drop-shadow(0 0 6px hsl(var(--primary) / 0.7));
+    animation: dash-draw 2s linear infinite;
+    vector-effect: non-scaling-stroke;
+  }
+
+  /* Focused Element */
+  .floor-map-svg .focused-element {
+    opacity: 1.0 !important;
+    filter: drop-shadow(0 0 10px hsl(var(--primary) / 0.5));
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: pulse-glow 2s ease-in-out infinite;
+  }
+
+  .floor-map-svg .focused-element rect,
+  .floor-map-svg .focused-element circle,
+  .floor-map-svg .focused-element ellipse,
+  .floor-map-svg .focused-element polygon {
+    stroke: hsl(var(--primary)) !important;
+    stroke-width: 3px !important;
+    stroke-opacity: 1 !important;
+    fill: hsl(var(--primary) / 0.2) !important;
+    vector-effect: non-scaling-stroke;
+  }
+
+  .floor-map-svg .focused-element text,
+  .floor-map-svg .focused-element tspan {
+    stroke: none !important;
+    fill: hsl(var(--foreground)) !important;
+    font-weight: 800 !important;
+    font-size: 1.1em;
+    text-shadow: 0 0 15px hsl(var(--background));
+  }
+
+  .floor-map-svg .dimmed-element {
+    opacity: 0.45;
+    transition: opacity 0.5s ease;
+  }
+
+  @keyframes pulse-glow {
+
+    0%,
+    100% {
+      filter: drop-shadow(0 0 5px hsl(var(--primary) / 0.4));
+      transform: scale(1);
+    }
+
+    50% {
+      filter: drop-shadow(0 0 12px hsl(var(--primary) / 0.8));
+      transform: scale(1.03);
+    }
+  }
+
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: hsl(var(--accent));
+    border-radius: 10px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--muted-foreground));
+  }
+}

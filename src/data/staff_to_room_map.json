@@ -1,0 +1,219 @@
+[
+    {
+        "full_name": "Mrs. Sheetal N. Gosavi",
+        "designation": "Sr.Lecturer",
+        "department": "Computer Technology",
+        "assigned_room_number": "126",
+        "assigned_room_name": "Microprocessor Lab"
+    },
+    {
+        "full_name": "Mr. Dattu B. Zambare",
+        "designation": "Lecturer",
+        "department": "Computer Technology",
+        "assigned_room_number": "127",
+        "assigned_room_name": "Network & Internet Lab"
+    },
+    {
+        "full_name": "Ms. Shivani S. Shinde",
+        "designation": "Lecturer",
+        "department": "Computer Technology",
+        "assigned_room_number": "128",
+        "assigned_room_name": "Digital & Unix Lab"
+    },
+    {
+        "full_name": "Mr. Prashant G. Aher",
+        "designation": "Sr.Lecturer",
+        "department": "Computer Technology",
+        "assigned_room_number": "129",
+        "assigned_room_name": "Basic Electronics Lab"
+    },
+    {
+        "full_name": "Mr. Gautam M. Lodha",
+        "designation": "Sr.Lecturer",
+        "department": "Computer Technology",
+        "assigned_room_number": "130",
+        "assigned_room_name": "Software Testing Lab"
+    },
+    {
+        "full_name": "Mrs. Shital M. Devadhe",
+        "designation": "Lecturer",
+        "department": "Computer Technology",
+        "assigned_room_number": "131",
+        "assigned_room_name": "Programming Lab"
+    },
+    {
+        "full_name": "Mr. Sharad S. Pawar",
+        "designation": "Lecturer",
+        "department": "Electronics & Telecommunication",
+        "assigned_room_number": "109",
+        "assigned_room_name": "Electrical Lab"
+    },
+    {
+        "full_name": "Miss Megha B. Shinde",
+        "designation": "Lecturer",
+        "department": "Computer Technology",
+        "assigned_room_number": "112",
+        "assigned_room_name": "Hardware Lab"
+    },
+    {
+        "full_name": "Mr. Parag R. Sali",
+        "designation": "Head Of Department",
+        "department": "Computer Technology",
+        "assigned_room_number": "132",
+        "assigned_room_name": "HOD Cabin"
+    },
+    {
+        "full_name": "Ms. Swati M. Bachhav",
+        "designation": "Lecturer",
+        "department": "Electronics & Telecommunication",
+        "assigned_room_number": "107",
+        "assigned_room_name": "Digital & Microcontroller Lab"
+    },
+    {
+        "full_name": "Mrs. Pratiksha V. Narale",
+        "designation": "Lecturer",
+        "department": "Electronics & Telecommunication",
+        "assigned_room_number": "106",
+        "assigned_room_name": "Communication and Advanced Communication Lab"
+    },
+    {
+        "full_name": "Mr. Jitendra V. Shimpi",
+        "designation": "Instructor",
+        "department": "Electronics & Telecommunication",
+        "assigned_room_number": "104",
+        "assigned_room_name": "Measurement & Control Lab"
+    },
+    {
+        "full_name": "Ms. Pallavi S. Patil",
+        "designation": "Lecturer",
+        "department": "Electronics & Telecommunication",
+        "assigned_room_number": "103",
+        "assigned_room_name": "Analog Electronics Lab"
+    },
+    {
+        "full_name": "Mr. Manish A. Nalawade",
+        "designation": "Lecturer",
+        "department": "Electronics & Telecommunication",
+        "assigned_room_number": "102",
+        "assigned_room_name": "UNASSIGNED"
+    },
+    {
+        "full_name": "Mr. Nilesh R. Thakare",
+        "designation": "Head Of Department",
+        "department": "Electronics & Telecommunication",
+        "assigned_room_number": "133",
+        "assigned_room_name": "UNASSIGNED"
+    },
+    {
+        "full_name": "M.R. Dugaje",
+        "designation": "Lecturer",
+        "department": "Science & Humanities",
+        "assigned_room_number": "203",
+        "assigned_room_name": "Physics Lab"
+    },
+    {
+        "full_name": "Mrs. Gill",
+        "designation": "Lecturer",
+        "department": "Science & Humanities",
+        "assigned_room_number": "204",
+        "assigned_room_name": "Language Lab"
+    },
+    {
+        "full_name": "Mr. Ganesh p. Kuwavat",
+        "designation": "Librarian",
+        "department": "General",
+        "assigned_room_number": "016",
+        "assigned_room_name": "Library"
+    },
+    {
+        "full_name": "Mr. Kunal K. Kale",
+        "designation": "Lecturer",
+        "department": "Civil Engineering",
+        "assigned_room_number": "014",
+        "assigned_room_name": "UNASSIGNED"
+    },
+    {
+        "full_name": "Mr. Dipak B. Pawar",
+        "designation": "Head Of Department",
+        "department": "Civil Engineering",
+        "assigned_room_number": "013",
+        "assigned_room_name": "UNASSIGNED"
+    },
+    {
+        "full_name": "Mrs. M.M. Wagh",
+        "designation": "Lecturer",
+        "department": "General",
+        "assigned_room_number": "010",
+        "assigned_room_name": "Chemistry Lab"
+    },
+    {
+        "full_name": "Mr. Ganesh J. Pagar",
+        "designation": "Lecturer",
+        "department": "Mechanical Engineering",
+        "assigned_room_number": "024",
+        "assigned_room_name": "UNASSIGNED"
+    },
+    {
+        "full_name": "Mr. R.R. Sonawane",
+        "designation": "Lecturer",
+        "department": "Civil Engineering",
+        "assigned_room_number": "009",
+        "assigned_room_name": "PHE Lab"
+    },
+    {
+        "full_name": "Mr. Amol S. Nankar",
+        "designation": "Sr.Lecturer",
+        "department": "Mechanical Engineering",
+        "assigned_room_number": "007",
+        "assigned_room_name": "Theory of Mechanics Lab"
+    },
+    {
+        "full_name": "Mr. Shailesh S. Parkhe",
+        "designation": "Lecturer",
+        "department": "Mechanical Engineering",
+        "assigned_room_number": "006",
+        "assigned_room_name": "Metrology and Quality Control Lab"
+    },
+    {
+        "full_name": "Mr. Kishor S. Sonawane",
+        "designation": "Lecturer",
+        "department": "Mechanical Engineering",
+        "assigned_room_number": "004",
+        "assigned_room_name": "RAC Lab"
+    },
+    {
+        "full_name": "Mr. Alkesh S. Ajamere",
+        "designation": "Sr.Lecturer",
+        "department": "Mechanical Engineering",
+        "assigned_room_number": "003",
+        "assigned_room_name": "Thermal Engineering Lab"
+    },
+    {
+        "full_name": "Dr. Dinesh V. Lohar",
+        "designation": "Head of Department",
+        "department": "Mechanical Engineering",
+        "assigned_room_number": "027",
+        "assigned_room_name": "HOD Cabin"
+    },
+    {
+        "full_name": "Mr. Yogesh V. Khairnar",
+        "designation": "Lecturer",
+        "department": "Mechanical Engineering",
+        "assigned_room_number": "002",
+        "assigned_room_name": "CAD Lab / CAM Lab"
+    },
+    {
+        "full_name": "Mr. Sanket Rajendra Vyavahare",
+        "designation": "Lecturer",
+        "department": "Civil Engineering",
+        "assigned_room_number": "B02",
+        "assigned_room_name": "UNASSIGNED"
+    },
+    {
+        "full_name": "Mr. Vishal Wankhede",
+        "designation": "Head Of Department",
+        "department": "Science & Humanities",
+        "assigned_room_number": "210",
+        "assigned_room_name": "F.Y. Coordinator"
+    }
+]

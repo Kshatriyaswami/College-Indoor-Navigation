@@ -1,0 +1,28 @@
+{
+    "departments": [
+        {
+            "id": "computer-eng",
+            "name": "Computer Technology"
+        },
+        {
+            "id": "entc-eng",
+            "name": "Electronics & Telecommunication"
+        },
+        {
+            "id": "mech-eng",
+            "name": "Mechanical Engineering"
+        },
+        {
+            "id": "civil-eng",
+            "name": "Civil Engineering"
+        },
+        {
+            "id": "sci-hum",
+            "name": "Science & Humanities"
+        },
+        {
+            "id": "admin-office",
+            "name": "General Administration"
+        }
+    ]
+}

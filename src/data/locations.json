@@ -1,0 +1,40 @@
+{
+  "startingPoints": [
+    {
+      "id": "node-g-ent-main",
+      "name": "Main Entrance",
+      "floor": "ground",
+      "description": "Main gate entrance of the building"
+    },
+    {
+      "id": "node-b-ent-main",
+      "name": "Basement Entrance",
+      "floor": "basement",
+      "description": "Lower level entrance"
+    },
+    {
+      "id": "node-g-stair",
+      "name": "Main Staircase (G)",
+      "floor": "ground",
+      "description": "Central staircase"
+    },
+    {
+      "id": "auditorium-301",
+      "name": "Auditorium",
+      "floor": "third",
+      "description": "Main auditorium entrance"
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "room-library",
+      "name": "Library",
+      "floor": "ground"
+    },
+    {
+      "id": "office-principal",
+      "name": "Principal Office",
+      "floor": "ground"
+    }
+  ]
+}

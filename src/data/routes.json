@@ -1,0 +1,1718 @@
+{
+  "routes": {
+    "class-g1": {
+      "node-g-ent-main": [
+        {
+          "step": 1,
+          "instruction": "Enter the building through the main entrance",
+          "floor": "ground",
+          "landmark": "Main Entrance",
+          "focus": "ENT"
+        },
+        {
+          "step": 2,
+          "instruction": "Walk straight along the main corridor",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 3,
+          "instruction": "Classroom G1 will be on your left",
+          "floor": "ground",
+          "landmark": "Classroom G1",
+          "focus": "CLASS_G"
+        }
+      ],
+      "node-g-cor-main": [
+        {
+          "step": 1,
+          "instruction": "Stand facing the main corridor",
+          "floor": "ground",
+          "landmark": "Main Lobby",
+          "focus": "COR_G_H"
+        },
+        {
+          "step": 2,
+          "instruction": "Walk straight for a short distance",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 3,
+          "instruction": "Classroom G1 will be on your left",
+          "floor": "ground",
+          "landmark": "Classroom G1",
+          "focus": "CLASS_G"
+        }
+      ],
+      "node-g-stair": [
+        {
+          "step": 1,
+          "instruction": "Walk towards the main corridor",
+          "floor": "ground",
+          "landmark": "Staircase",
+          "focus": "STAIR"
+        },
+        {
+          "step": 2,
+          "instruction": "Turn left and walk straight",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 3,
+          "instruction": "Classroom G1 will be on your left",
+          "floor": "ground",
+          "landmark": "Classroom G1",
+          "focus": "CLASS_G"
+        }
+      ],
+      "auditorium-301": [
+        {
+          "step": 1,
+          "instruction": "Exit the auditorium",
+          "floor": "ground",
+          "landmark": "Auditorium Exit",
+          "focus": "COR_G_H"
+        },
+        {
+          "step": 2,
+          "instruction": "Walk towards the main corridor",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 3,
+          "instruction": "Classroom G1 will be on your left",
+          "floor": "ground",
+          "landmark": "Classroom G1",
+          "focus": "CLASS_G"
+        }
+      ]
+    },
+    "admin-office": {
+      "node-g-ent-main": [
+        {
+          "step": 1,
+          "instruction": "Enter the building through the main entrance",
+          "floor": "ground",
+          "landmark": "Main Entrance",
+          "focus": "ENT"
+        },
+        {
+          "step": 2,
+          "instruction": "Walk straight along the corridor",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 3,
+          "instruction": "Turn right near the office signboard",
+          "floor": "ground",
+          "landmark": "Office Signboard",
+          "focus": "COR_G_H"
+        },
+        {
+          "step": 4,
+          "instruction": "Admin office will be in front of you",
+          "floor": "ground",
+          "landmark": "Admin Office",
+          "focus": "OFFICE_G"
+        }
+      ],
+      "node-g-cor-main": [
+        {
+          "step": 1,
+          "instruction": "Walk towards the main corridor",
+          "floor": "ground",
+          "landmark": "Main Lobby",
+          "focus": "COR_G_H"
+        },
+        {
+          "step": 2,
+          "instruction": "Turn right near the notice board",
+          "floor": "ground",
+          "landmark": "Notice Board",
+          "focus": "COR_G_H"
+        },
+        {
+          "step": 3,
+          "instruction": "Admin office will be in front of you",
+          "floor": "ground",
+          "landmark": "Admin Office",
+          "focus": "OFFICE_G"
+        }
+      ],
+      "node-g-stair": [
+        {
+          "step": 1,
+          "instruction": "Walk towards the main lobby",
+          "floor": "ground",
+          "landmark": "Staircase",
+          "focus": "STAIR"
+        },
+        {
+          "step": 2,
+          "instruction": "Turn right near the notice board",
+          "floor": "ground",
+          "landmark": "Notice Board",
+          "focus": "COR_G_H"
+        },
+        {
+          "step": 3,
+          "instruction": "Admin office will be in front of you",
+          "floor": "ground",
+          "landmark": "Admin Office",
+          "focus": "OFFICE_G"
+        }
+      ],
+      "auditorium-301": [
+        {
+          "step": 1,
+          "instruction": "Exit the auditorium",
+          "floor": "ground",
+          "landmark": "Auditorium Exit",
+          "focus": "COR_G_H"
+        },
+        {
+          "step": 2,
+          "instruction": "Walk to the main corridor",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 3,
+          "instruction": "Turn right near the office signboard",
+          "floor": "ground",
+          "landmark": "Office Signboard",
+          "focus": "COR_G_H"
+        },
+        {
+          "step": 4,
+          "instruction": "Admin office will be in front of you",
+          "floor": "ground",
+          "landmark": "Admin Office",
+          "focus": "OFFICE_G"
+        }
+      ]
+    },
+    "main-staircase-dest": {
+      "node-g-ent-main": [
+        {
+          "step": 1,
+          "instruction": "Enter the building through the main entrance",
+          "floor": "ground",
+          "landmark": "Main Entrance",
+          "focus": "ENT"
+        },
+        {
+          "step": 2,
+          "instruction": "Walk straight along the main corridor",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 3,
+          "instruction": "You will see the staircase ahead",
+          "floor": "ground",
+          "landmark": "Main Staircase",
+          "focus": "STAIR"
+        }
+      ],
+      "node-g-cor-main": [
+        {
+          "step": 1,
+          "instruction": "Face the main corridor",
+          "floor": "ground",
+          "landmark": "Main Lobby",
+          "focus": "COR_G_H"
+        },
+        {
+          "step": 2,
+          "instruction": "Walk straight",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 3,
+          "instruction": "The staircase will be ahead",
+          "floor": "ground",
+          "landmark": "Main Staircase",
+          "focus": "STAIR"
+        }
+      ],
+      "auditorium-301": [
+        {
+          "step": 1,
+          "instruction": "Exit the auditorium",
+          "floor": "ground",
+          "landmark": "Auditorium Exit",
+          "focus": "COR_G_H"
+        },
+        {
+          "step": 2,
+          "instruction": "Walk towards the main corridor",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 3,
+          "instruction": "The staircase will be ahead",
+          "floor": "ground",
+          "landmark": "Main Staircase",
+          "focus": "STAIR"
+        }
+      ]
+    },
+    "room-101": {
+      "node-g-stair": [
+        {
+          "step": 1,
+          "instruction": "Climb the staircase to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 2,
+          "instruction": "Turn left after reaching the first floor",
+          "floor": "first",
+          "landmark": "Corridor",
+          "focus": "COR_F1"
+        },
+        {
+          "step": 3,
+          "instruction": "Walk straight along the corridor",
+          "floor": "first",
+          "landmark": "Corridor",
+          "focus": "COR_F1"
+        },
+        {
+          "step": 4,
+          "instruction": "Room 101 will be on your right",
+          "floor": "first",
+          "landmark": "Room 101",
+          "focus": "CLASS_101_135"
+        }
+      ],
+      "node-g-ent-main": [
+        {
+          "step": 1,
+          "instruction": "Enter the building through the main entrance",
+          "floor": "ground",
+          "landmark": "Main Entrance",
+          "focus": "ENT"
+        },
+        {
+          "step": 2,
+          "instruction": "Walk straight to the staircase",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 3,
+          "instruction": "Climb to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 4,
+          "instruction": "Turn left after the staircase",
+          "floor": "first",
+          "landmark": "Corridor",
+          "focus": "COR_F1"
+        },
+        {
+          "step": 5,
+          "instruction": "Room 101 will be on your right",
+          "floor": "first",
+          "landmark": "Room 101",
+          "focus": "CLASS_101_135"
+        }
+      ],
+      "node-g-cor-main": [
+        {
+          "step": 1,
+          "instruction": "Walk towards the staircase",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 2,
+          "instruction": "Climb to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 3,
+          "instruction": "Turn left after the staircase",
+          "floor": "first",
+          "landmark": "Corridor",
+          "focus": "COR_F1"
+        },
+        {
+          "step": 4,
+          "instruction": "Room 101 will be on your right",
+          "floor": "first",
+          "landmark": "Room 101",
+          "focus": "CLASS_101_135"
+        }
+      ],
+      "auditorium-301": [
+        {
+          "step": 1,
+          "instruction": "Exit the auditorium",
+          "floor": "ground",
+          "landmark": "Auditorium Exit",
+          "focus": "COR_G_H"
+        },
+        {
+          "step": 2,
+          "instruction": "Walk to the staircase",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 3,
+          "instruction": "Climb to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 4,
+          "instruction": "Turn left after the staircase",
+          "floor": "first",
+          "landmark": "Corridor",
+          "focus": "COR_F1"
+        },
+        {
+          "step": 5,
+          "instruction": "Room 101 will be on your right",
+          "floor": "first",
+          "landmark": "Room 101",
+          "focus": "CLASS_101_135"
+        }
+      ]
+    },
+    "room-102": {
+      "node-g-stair": [
+        {
+          "step": 1,
+          "instruction": "Climb the staircase to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 2,
+          "instruction": "Turn left after reaching the first floor",
+          "floor": "first",
+          "landmark": "Corridor",
+          "focus": "COR_F1"
+        },
+        {
+          "step": 3,
+          "instruction": "Walk straight along the corridor",
+          "floor": "first",
+          "landmark": "Corridor",
+          "focus": "COR_F1"
+        },
+        {
+          "step": 4,
+          "instruction": "Room 102 will be on your right",
+          "floor": "first",
+          "landmark": "Room 102",
+          "focus": "CLASS_101_135"
+        }
+      ],
+      "node-g-ent-main": [
+        {
+          "step": 1,
+          "instruction": "Enter the building through the main entrance",
+          "floor": "ground",
+          "landmark": "Main Entrance",
+          "focus": "ENT"
+        },
+        {
+          "step": 2,
+          "instruction": "Walk straight to the staircase",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 3,
+          "instruction": "Climb to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 4,
+          "instruction": "Turn left after the staircase",
+          "floor": "first",
+          "landmark": "Corridor",
+          "focus": "COR_F1"
+        },
+        {
+          "step": 5,
+          "instruction": "Room 102 will be on your right",
+          "floor": "first",
+          "landmark": "Room 102",
+          "focus": "CLASS_101_135"
+        }
+      ],
+      "node-g-cor-main": [
+        {
+          "step": 1,
+          "instruction": "Walk towards the staircase",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 2,
+          "instruction": "Climb to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 3,
+          "instruction": "Turn left after the staircase",
+          "floor": "first",
+          "landmark": "Corridor",
+          "focus": "COR_F1"
+        },
+        {
+          "step": 4,
+          "instruction": "Room 102 will be on your right",
+          "floor": "first",
+          "landmark": "Room 102",
+          "focus": "CLASS_101_135"
+        }
+      ],
+      "auditorium-301": [
+        {
+          "step": 1,
+          "instruction": "Exit the auditorium",
+          "floor": "ground",
+          "landmark": "Auditorium Exit",
+          "focus": "COR_G_H"
+        },
+        {
+          "step": 2,
+          "instruction": "Walk to the staircase",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 3,
+          "instruction": "Climb to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 4,
+          "instruction": "Turn left after the staircase",
+          "floor": "first",
+          "landmark": "Corridor",
+          "focus": "COR_F1"
+        },
+        {
+          "step": 5,
+          "instruction": "Room 102 will be on your right",
+          "floor": "first",
+          "landmark": "Room 102",
+          "focus": "CLASS_101_135"
+        }
+      ]
+    },
+    "lab-f1": {
+      "node-g-stair": [
+        {
+          "step": 1,
+          "instruction": "Climb the staircase to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 2,
+          "instruction": "Walk straight along the main corridor",
+          "floor": "first",
+          "landmark": "Corridor",
+          "focus": "COR_F1"
+        },
+        {
+          "step": 3,
+          "instruction": "Continue till the end of the corridor",
+          "floor": "first",
+          "landmark": "End of Corridor",
+          "focus": "COR_F1"
+        },
+        {
+          "step": 4,
+          "instruction": "The laboratory will be in front of you",
+          "floor": "first",
+          "landmark": "Laboratory F1",
+          "focus": "LAB_COMP"
+        }
+      ],
+      "node-g-ent-main": [
+        {
+          "step": 1,
+          "instruction": "Enter the building through the main entrance",
+          "floor": "ground",
+          "landmark": "Main Entrance",
+          "focus": "ENT"
+        },
+        {
+          "step": 2,
+          "instruction": "Walk straight to the staircase",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 3,
+          "instruction": "Climb to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 4,
+          "instruction": "Walk straight till the end of the corridor",
+          "floor": "first",
+          "landmark": "Corridor",
+          "focus": "COR_F1"
+        },
+        {
+          "step": 5,
+          "instruction": "The laboratory will be in front of you",
+          "floor": "first",
+          "landmark": "Laboratory F1",
+          "focus": "LAB_COMP"
+        }
+      ],
+      "node-g-cor-main": [
+        {
+          "step": 1,
+          "instruction": "Walk towards the staircase",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 2,
+          "instruction": "Climb to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 3,
+          "instruction": "Walk straight till the end of the corridor",
+          "floor": "first",
+          "landmark": "Corridor",
+          "focus": "COR_F1"
+        },
+        {
+          "step": 4,
+          "instruction": "The laboratory will be in front of you",
+          "floor": "first",
+          "landmark": "Laboratory F1",
+          "focus": "LAB_COMP"
+        }
+      ],
+      "auditorium-301": [
+        {
+          "step": 1,
+          "instruction": "Exit the auditorium",
+          "floor": "ground",
+          "landmark": "Auditorium Exit",
+          "focus": "COR_G_H"
+        },
+        {
+          "step": 2,
+          "instruction": "Walk to the staircase",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 3,
+          "instruction": "Climb to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 4,
+          "instruction": "Walk straight till the end of the corridor",
+          "floor": "first",
+          "landmark": "Corridor",
+          "focus": "COR_F1"
+        },
+        {
+          "step": 5,
+          "instruction": "The laboratory will be in front of you",
+          "floor": "first",
+          "landmark": "Laboratory F1",
+          "focus": "LAB_COMP"
+        }
+      ]
+    },
+    "room-201": {
+      "node-g-stair": [
+        {
+          "step": 1,
+          "instruction": "Climb the staircase to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 2,
+          "instruction": "Continue climbing to the second floor",
+          "floor": "second",
+          "landmark": "Second Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 3,
+          "instruction": "Turn left after reaching the floor",
+          "floor": "second",
+          "landmark": "Corridor",
+          "focus": "COR_F2"
+        },
+        {
+          "step": 4,
+          "instruction": "Walk straight along the corridor",
+          "floor": "second",
+          "landmark": "Corridor",
+          "focus": "COR_F2"
+        },
+        {
+          "step": 5,
+          "instruction": "Room 201 will be on your right",
+          "floor": "second",
+          "landmark": "Room 201",
+          "focus": "CLASS_201_212"
+        }
+      ],
+      "node-g-ent-main": [
+        {
+          "step": 1,
+          "instruction": "Enter the building through the main entrance",
+          "floor": "ground",
+          "landmark": "Main Entrance",
+          "focus": "ENT"
+        },
+        {
+          "step": 2,
+          "instruction": "Walk straight to the staircase",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 3,
+          "instruction": "Climb to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 4,
+          "instruction": "Continue climbing to the second floor",
+          "floor": "second",
+          "landmark": "Second Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 5,
+          "instruction": "Turn left after the staircase",
+          "floor": "second",
+          "landmark": "Corridor",
+          "focus": "COR_F2"
+        },
+        {
+          "step": 6,
+          "instruction": "Room 201 will be on your right",
+          "floor": "second",
+          "landmark": "Room 201",
+          "focus": "CLASS_201_212"
+        }
+      ],
+      "node-g-cor-main": [
+        {
+          "step": 1,
+          "instruction": "Walk towards the staircase",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 2,
+          "instruction": "Climb to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 3,
+          "instruction": "Continue climbing to the second floor",
+          "floor": "second",
+          "landmark": "Second Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 4,
+          "instruction": "Turn left after the staircase",
+          "floor": "second",
+          "landmark": "Corridor",
+          "focus": "COR_F2"
+        },
+        {
+          "step": 5,
+          "instruction": "Room 201 will be on your right",
+          "floor": "second",
+          "landmark": "Room 201",
+          "focus": "CLASS_201_212"
+        }
+      ],
+      "auditorium-301": [
+        {
+          "step": 1,
+          "instruction": "Exit the auditorium",
+          "floor": "ground",
+          "landmark": "Auditorium Exit",
+          "focus": "COR_G_H"
+        },
+        {
+          "step": 2,
+          "instruction": "Walk to the staircase",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 3,
+          "instruction": "Climb to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 4,
+          "instruction": "Continue climbing to the second floor",
+          "floor": "second",
+          "landmark": "Second Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 5,
+          "instruction": "Turn left after the staircase",
+          "floor": "second",
+          "landmark": "Corridor",
+          "focus": "COR_F2"
+        },
+        {
+          "step": 6,
+          "instruction": "Room 201 will be on your right",
+          "floor": "second",
+          "landmark": "Room 201",
+          "focus": "CLASS_201_212"
+        }
+      ]
+    },
+    "lab-f2": {
+      "node-g-stair": [
+        {
+          "step": 1,
+          "instruction": "Climb the staircase to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 2,
+          "instruction": "Continue climbing to the second floor",
+          "floor": "second",
+          "landmark": "Second Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 3,
+          "instruction": "Walk straight along the corridor",
+          "floor": "second",
+          "landmark": "Corridor",
+          "focus": "COR_F2"
+        },
+        {
+          "step": 4,
+          "instruction": "Continue till the end of the corridor",
+          "floor": "second",
+          "landmark": "End of Corridor",
+          "focus": "COR_F2"
+        },
+        {
+          "step": 5,
+          "instruction": "The laboratory will be in front of you",
+          "floor": "second",
+          "landmark": "Laboratory F2",
+          "focus": "COMP_CENTER"
+        }
+      ],
+      "node-g-ent-main": [
+        {
+          "step": 1,
+          "instruction": "Enter the building through the main entrance",
+          "floor": "ground",
+          "landmark": "Main Entrance",
+          "focus": "ENT"
+        },
+        {
+          "step": 2,
+          "instruction": "Walk straight to the staircase",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 3,
+          "instruction": "Climb to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 4,
+          "instruction": "Continue climbing to the second floor",
+          "floor": "second",
+          "landmark": "Second Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 5,
+          "instruction": "Walk straight till the end of the corridor",
+          "floor": "second",
+          "landmark": "Corridor",
+          "focus": "COR_F2"
+        },
+        {
+          "step": 6,
+          "instruction": "The laboratory will be in front of you",
+          "floor": "second",
+          "landmark": "Laboratory F2",
+          "focus": "COMP_CENTER"
+        }
+      ],
+      "node-g-cor-main": [
+        {
+          "step": 1,
+          "instruction": "Walk towards the staircase",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 2,
+          "instruction": "Climb to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 3,
+          "instruction": "Continue climbing to the second floor",
+          "floor": "second",
+          "landmark": "Second Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 4,
+          "instruction": "Walk straight till the end of the corridor",
+          "floor": "second",
+          "landmark": "Corridor",
+          "focus": "COR_F2"
+        },
+        {
+          "step": 5,
+          "instruction": "The laboratory will be in front of you",
+          "floor": "second",
+          "landmark": "Laboratory F2",
+          "focus": "COMP_CENTER"
+        }
+      ],
+      "auditorium-301": [
+        {
+          "step": 1,
+          "instruction": "Exit the auditorium",
+          "floor": "ground",
+          "landmark": "Auditorium Exit",
+          "focus": "COR_G_H"
+        },
+        {
+          "step": 2,
+          "instruction": "Walk to the staircase",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 3,
+          "instruction": "Climb to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 4,
+          "instruction": "Continue climbing to the second floor",
+          "floor": "second",
+          "landmark": "Second Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 5,
+          "instruction": "Walk straight till the end of the corridor",
+          "floor": "second",
+          "landmark": "Corridor",
+          "focus": "COR_F2"
+        },
+        {
+          "step": 6,
+          "instruction": "The laboratory will be in front of you",
+          "floor": "second",
+          "landmark": "Laboratory F2",
+          "focus": "COMP_CENTER"
+        }
+      ]
+    },
+    "staff-room": {
+      "node-g-stair": [
+        {
+          "step": 1,
+          "instruction": "Climb the staircase to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 2,
+          "instruction": "Continue climbing to the second floor",
+          "floor": "second",
+          "landmark": "Second Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 3,
+          "instruction": "Turn right after reaching the floor",
+          "floor": "second",
+          "landmark": "Corridor",
+          "focus": "COR_F2"
+        },
+        {
+          "step": 4,
+          "instruction": "Walk straight",
+          "floor": "second",
+          "landmark": "Corridor",
+          "focus": "COR_F2"
+        },
+        {
+          "step": 5,
+          "instruction": "Staff room will be on your left",
+          "floor": "second",
+          "landmark": "Staff Room",
+          "focus": "STAFF_ADMIN"
+        }
+      ],
+      "node-g-ent-main": [
+        {
+          "step": 1,
+          "instruction": "Enter the building through the main entrance",
+          "floor": "ground",
+          "landmark": "Main Entrance",
+          "focus": "ENT"
+        },
+        {
+          "step": 2,
+          "instruction": "Walk straight to the staircase",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 3,
+          "instruction": "Climb to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 4,
+          "instruction": "Continue climbing to the second floor",
+          "floor": "second",
+          "landmark": "Second Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 5,
+          "instruction": "Turn right after the staircase",
+          "floor": "second",
+          "landmark": "Corridor",
+          "focus": "COR_F2"
+        },
+        {
+          "step": 6,
+          "instruction": "Staff room will be on your left",
+          "floor": "second",
+          "landmark": "Staff Room",
+          "focus": "STAFF_ADMIN"
+        }
+      ],
+      "node-g-cor-main": [
+        {
+          "step": 1,
+          "instruction": "Walk towards the staircase",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 2,
+          "instruction": "Climb to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 3,
+          "instruction": "Continue climbing to the second floor",
+          "floor": "second",
+          "landmark": "Second Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 4,
+          "instruction": "Turn right after the staircase",
+          "floor": "second",
+          "landmark": "Corridor",
+          "focus": "COR_F2"
+        },
+        {
+          "step": 5,
+          "instruction": "Staff room will be on your left",
+          "floor": "second",
+          "landmark": "Staff Room",
+          "focus": "STAFF_ADMIN"
+        }
+      ],
+      "auditorium-301": [
+        {
+          "step": 1,
+          "instruction": "Exit the auditorium",
+          "floor": "ground",
+          "landmark": "Auditorium Exit",
+          "focus": "COR_G_H"
+        },
+        {
+          "step": 2,
+          "instruction": "Walk to the staircase",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 3,
+          "instruction": "Climb to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 4,
+          "instruction": "Continue climbing to the second floor",
+          "floor": "second",
+          "landmark": "Second Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 5,
+          "instruction": "Turn right after the staircase",
+          "floor": "second",
+          "landmark": "Corridor",
+          "focus": "COR_F2"
+        },
+        {
+          "step": 6,
+          "instruction": "Staff room will be on your left",
+          "floor": "second",
+          "landmark": "Staff Room",
+          "focus": "STAFF_ADMIN"
+        }
+      ]
+    },
+    "auditorium-dest": {
+      "node-g-stair": [
+        {
+          "step": 1,
+          "instruction": "Climb the staircase to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 2,
+          "instruction": "Continue climbing to the second floor",
+          "floor": "second",
+          "landmark": "Second Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 3,
+          "instruction": "Continue climbing to the third floor",
+          "floor": "third",
+          "landmark": "Third Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 4,
+          "instruction": "Walk straight towards the lobby area",
+          "floor": "third",
+          "landmark": "Lobby",
+          "focus": "LOBBY_F3"
+        },
+        {
+          "step": 5,
+          "instruction": "The auditorium will be in front of you",
+          "floor": "third",
+          "landmark": "Auditorium",
+          "focus": "AUD"
+        }
+      ],
+      "node-g-ent-main": [
+        {
+          "step": 1,
+          "instruction": "Enter the building through the main entrance",
+          "floor": "ground",
+          "landmark": "Main Entrance",
+          "focus": "ENT"
+        },
+        {
+          "step": 2,
+          "instruction": "Walk towards the staircase",
+          "floor": "ground",
+          "landmark": "Staircase",
+          "focus": "STAIR"
+        },
+        {
+          "step": 3,
+          "instruction": "Climb to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 4,
+          "instruction": "Continue climbing to the second floor",
+          "floor": "second",
+          "landmark": "Second Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 5,
+          "instruction": "Continue climbing to the third floor",
+          "floor": "third",
+          "landmark": "Third Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 6,
+          "instruction": "Walk straight towards the lobby",
+          "floor": "third",
+          "landmark": "Lobby",
+          "focus": "LOBBY_F3"
+        },
+        {
+          "step": 7,
+          "instruction": "The auditorium will be in front of you",
+          "floor": "third",
+          "landmark": "Auditorium",
+          "focus": "AUD"
+        }
+      ],
+      "node-g-cor-main": [
+        {
+          "step": 1,
+          "instruction": "Walk towards the staircase",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 2,
+          "instruction": "Climb to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 3,
+          "instruction": "Continue climbing to the second floor",
+          "floor": "second",
+          "landmark": "Second Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 4,
+          "instruction": "Continue climbing to the third floor",
+          "floor": "third",
+          "landmark": "Third Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 5,
+          "instruction": "Walk straight towards the lobby",
+          "floor": "third",
+          "landmark": "Lobby",
+          "focus": "LOBBY_F3"
+        },
+        {
+          "step": 6,
+          "instruction": "The auditorium will be in front of you",
+          "floor": "third",
+          "landmark": "Auditorium",
+          "focus": "AUD"
+        }
+      ],
+      "auditorium-301": [
+        {
+          "step": 1,
+          "instruction": "Exit the auditorium",
+          "floor": "ground",
+          "landmark": "Auditorium Exit",
+          "focus": "COR_G_H"
+        },
+        {
+          "step": 2,
+          "instruction": "Walk to the staircase",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 3,
+          "instruction": "Climb to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 4,
+          "instruction": "Continue climbing to the second floor",
+          "floor": "second",
+          "landmark": "Second Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 5,
+          "instruction": "Continue climbing to the third floor",
+          "floor": "third",
+          "landmark": "Third Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 6,
+          "instruction": "Walk straight towards the lobby",
+          "floor": "third",
+          "landmark": "Lobby",
+          "focus": "LOBBY_F3"
+        },
+        {
+          "step": 7,
+          "instruction": "The auditorium will be in front of you",
+          "floor": "third",
+          "landmark": "Auditorium",
+          "focus": "AUD"
+        }
+      ]
+    },
+    "reading-room": {
+      "node-g-stair": [
+        {
+          "step": 1,
+          "instruction": "Climb the staircase to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 2,
+          "instruction": "Continue climbing to the second floor",
+          "floor": "second",
+          "landmark": "Second Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 3,
+          "instruction": "Continue climbing to the third floor",
+          "floor": "third",
+          "landmark": "Third Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 4,
+          "instruction": "Turn left after reaching the floor",
+          "floor": "third",
+          "landmark": "Corridor",
+          "focus": "LOBBY_F3"
+        },
+        {
+          "step": 5,
+          "instruction": "Walk straight along the corridor",
+          "floor": "third",
+          "landmark": "Corridor",
+          "focus": "LOBBY_F3"
+        },
+        {
+          "step": 6,
+          "instruction": "The reading room will be on your right",
+          "floor": "third",
+          "landmark": "Reading Room",
+          "focus": "READ"
+        }
+      ],
+      "node-g-ent-main": [
+        {
+          "step": 1,
+          "instruction": "Enter the building through the main entrance",
+          "floor": "ground",
+          "landmark": "Main Entrance",
+          "focus": "ENT"
+        },
+        {
+          "step": 2,
+          "instruction": "Walk straight to the staircase",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 3,
+          "instruction": "Climb to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 4,
+          "instruction": "Continue climbing to the second floor",
+          "floor": "second",
+          "landmark": "Second Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 5,
+          "instruction": "Continue climbing to the third floor",
+          "floor": "third",
+          "landmark": "Third Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 6,
+          "instruction": "Turn left after the staircase",
+          "floor": "third",
+          "landmark": "Corridor",
+          "focus": "LOBBY_F3"
+        },
+        {
+          "step": 7,
+          "instruction": "The reading room will be on your right",
+          "floor": "third",
+          "landmark": "Reading Room",
+          "focus": "READ"
+        }
+      ],
+      "node-g-cor-main": [
+        {
+          "step": 1,
+          "instruction": "Walk towards the staircase",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 2,
+          "instruction": "Climb to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 3,
+          "instruction": "Continue climbing to the second floor",
+          "floor": "second",
+          "landmark": "Second Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 4,
+          "instruction": "Continue climbing to the third floor",
+          "floor": "third",
+          "landmark": "Third Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 5,
+          "instruction": "Turn left after the staircase",
+          "floor": "third",
+          "landmark": "Corridor",
+          "focus": "LOBBY_F3"
+        },
+        {
+          "step": 6,
+          "instruction": "The reading room will be on your right",
+          "floor": "third",
+          "landmark": "Reading Room",
+          "focus": "READ"
+        }
+      ],
+      "auditorium-301": [
+        {
+          "step": 1,
+          "instruction": "Exit the auditorium",
+          "floor": "ground",
+          "landmark": "Auditorium Exit",
+          "focus": "COR_G_H"
+        },
+        {
+          "step": 2,
+          "instruction": "Walk to the staircase",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 3,
+          "instruction": "Climb to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 4,
+          "instruction": "Continue climbing to the second floor",
+          "floor": "second",
+          "landmark": "Second Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 5,
+          "instruction": "Continue climbing to the third floor",
+          "floor": "third",
+          "landmark": "Third Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 6,
+          "instruction": "Turn left and walk along the corridor",
+          "floor": "third",
+          "landmark": "Corridor",
+          "focus": "LOBBY_F3"
+        },
+        {
+          "step": 7,
+          "instruction": "The reading room will be on your right",
+          "floor": "third",
+          "landmark": "Reading Room",
+          "focus": "READ"
+        }
+      ]
+    },
+    "lobby-f3": {
+      "node-g-stair": [
+        {
+          "step": 1,
+          "instruction": "Climb the staircase to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 2,
+          "instruction": "Continue climbing to the second floor",
+          "floor": "second",
+          "landmark": "Second Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 3,
+          "instruction": "Continue climbing to the third floor",
+          "floor": "third",
+          "landmark": "Third Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 4,
+          "instruction": "Walk straight",
+          "floor": "third",
+          "landmark": "Lobby",
+          "focus": "LOBBY_F3"
+        },
+        {
+          "step": 5,
+          "instruction": "You are now in the third floor lobby",
+          "floor": "third",
+          "landmark": "Third Floor Lobby",
+          "focus": "LOBBY_F3"
+        }
+      ],
+      "node-g-ent-main": [
+        {
+          "step": 1,
+          "instruction": "Enter the building through the main entrance",
+          "floor": "ground",
+          "landmark": "Main Entrance",
+          "focus": "ENT"
+        },
+        {
+          "step": 2,
+          "instruction": "Walk straight to the staircase",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 3,
+          "instruction": "Climb to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 4,
+          "instruction": "Continue climbing to the second floor",
+          "floor": "second",
+          "landmark": "Second Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 5,
+          "instruction": "Continue climbing to the third floor",
+          "floor": "third",
+          "landmark": "Third Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 6,
+          "instruction": "You are now in the third floor lobby",
+          "floor": "third",
+          "landmark": "Third Floor Lobby",
+          "focus": "LOBBY_F3"
+        }
+      ],
+      "node-g-cor-main": [
+        {
+          "step": 1,
+          "instruction": "Walk towards the staircase",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 2,
+          "instruction": "Climb to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 3,
+          "instruction": "Continue climbing to the second floor",
+          "floor": "second",
+          "landmark": "Second Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 4,
+          "instruction": "Continue climbing to the third floor",
+          "floor": "third",
+          "landmark": "Third Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 5,
+          "instruction": "You are now in the third floor lobby",
+          "floor": "third",
+          "landmark": "Third Floor Lobby",
+          "focus": "LOBBY_F3"
+        }
+      ],
+      "auditorium-301": [
+        {
+          "step": 1,
+          "instruction": "Exit the auditorium",
+          "floor": "ground",
+          "landmark": "Auditorium Exit",
+          "focus": "COR_G_H"
+        },
+        {
+          "step": 2,
+          "instruction": "Walk to the staircase",
+          "floor": "ground",
+          "landmark": "Main Corridor",
+          "focus": "COR_G_V"
+        },
+        {
+          "step": 3,
+          "instruction": "Climb to the first floor",
+          "floor": "first",
+          "landmark": "First Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 4,
+          "instruction": "Continue climbing to the second floor",
+          "floor": "second",
+          "landmark": "Second Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 5,
+          "instruction": "Continue climbing to the third floor",
+          "floor": "third",
+          "landmark": "Third Floor Landing",
+          "focus": "STAIR"
+        },
+        {
+          "step": 6,
+          "instruction": "You are now in the third floor lobby",
+          "floor": "third",
+          "landmark": "Third Floor Lobby",
+          "focus": "LOBBY_F3"
+        }
+      ]
+    }
+  }
+}

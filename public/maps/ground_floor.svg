@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" style="background-color: white;">
+    <defs>
+        <style>
+            .corridor { fill: #f0f4f8; stroke: #bcccdc; stroke-width: 2; }
+            .office { fill: #ffe0b2; stroke: #fb8c00; stroke-width: 2; }
+            .lab { fill: #e3f2fd; stroke: #1976d2; stroke-width: 2; }
+            .classroom { fill: #e8f5e9; stroke: #43a047; stroke-width: 2; }
+            .amenity { fill: #f5f5f5; stroke: #757575; stroke-width: 2; }
+            .entrance { fill: #c8e6c9; stroke: #2e7d32; stroke-width: 3; }
+            .text-main { font-family: sans-serif; font-size: 14px; font-weight: bold; fill: #333; text-anchor: middle; dominant-baseline: middle; }
+            .text-id { font-family: sans-serif; font-size: 10px; fill: #666; text-anchor: middle; }
+            .focused-element { stroke: #ff0000; stroke-width: 5; filter: drop-shadow(0 0 8px rgba(255,0,0,0.5)); }
+            .dimmed-element { opacity: 0.45; }
+        </style>
+    </defs>
+    
+    <rect id="node-g-cor-main" x="100" y="400" width="800" height="50" class="corridor" />
+    <rect id="node-g-cor-side" x="100" y="100" width="50" height="600" class="corridor" />
+    
+    <!-- Left Wing (Vertical) -->
+    <g id="room-001"><rect x="0" y="600" width="100" height="100" class="classroom" /><text x="50" y="650" class="text-main">001</text></g>
+    <g id="room-002"><rect x="0" y="500" width="100" height="100" class="classroom" /><text x="50" y="550" class="text-main">002</text></g>
+    <g id="lab-003"><rect x="0" y="400" width="100" height="100" class="lab" /><text x="50" y="450" class="text-main">003</text></g>
+    <g id="hod-mech-004"><rect x="0" y="300" width="100" height="100" class="office" /><text x="50" y="350" class="text-main">HOD MECH</text></g>
+    <g id="faculty-005"><rect x="0" y="200" width="100" height="100" class="office" /><text x="50" y="250" class="text-main">Faculty</text></g>
+    <g id="toilet-g1"><rect x="0" y="100" width="100" height="100" class="amenity" /><text x="50" y="150" class="text-main">Toilet</text></g>
+    
+    <!-- Top Row (Horizontal) -->
+    <g id="lab-som-007"><rect x="150" y="300" width="80" height="100" class="lab" /><text x="190" y="350" class="text-main">SOM</text></g>
+    <g id="store-008"><rect x="230" y="300" width="80" height="100" class="office" /><text x="270" y="350" class="text-main">Store</text></g>
+    <g id="lab-phe-009"><rect x="310" y="300" width="80" height="100" class="lab" /><text x="350" y="350" class="text-main">PHE</text></g>
+    <g id="lab-chem-010"><rect x="390" y="300" width="80" height="100" class="lab" /><text x="430" y="350" class="text-main">Chem</text></g>
+    <g id="office-principal"><rect x="470" y="300" width="100" height="100" class="office" /><text x="520" y="350" class="text-main">Principal</text></g>
+    <g id="office-main-012"><rect x="570" y="300" width="100" height="100" class="office" /><text x="620" y="350" class="text-main">Office</text></g>
+    <g id="lab-ctsm-013a"><rect x="670" y="300" width="80" height="100" class="lab" /><text x="710" y="350" class="text-main">CTSM</text></g>
+    
+    <!-- Bottom Row (Horizontal) -->
+    <g id="edp-026a"><rect x="150" y="450" width="80" height="100" class="office" /><text x="190" y="500" class="text-main">EDP</text></g>
+    <g id="faculty-026b"><rect x="230" y="450" width="80" height="100" class="office" /><text x="270" y="500" class="text-main">Fac</text></g>
+    <g id="lab-survey-025"><rect x="310" y="450" width="80" height="100" class="lab" /><text x="350" y="500" class="text-main">Survey</text></g>
+    <g id="lab-auto-024"><rect x="390" y="450" width="80" height="100" class="lab" /><text x="430" y="500" class="text-main">Auto</text></g>
+    <g id="office-student-023"><rect x="470" y="450" width="100" height="100" class="office" /><text x="520" y="500" class="text-main">Student</text></g>
+    <g id="lab-sommos-022"><rect x="570" y="450" width="150" height="100" class="lab" /><text x="645" y="500" class="text-main">SOM/MOS</text></g>
+    
+    <!-- Right Wing -->
+    <g id="room-library"><rect x="750" y="100" width="200" height="600" class="office" /><text x="850" y="400" class="text-main">Library</text></g>
+
+    <!-- Core -->
+    <g id="node-g-lift"><rect x="100" y="50" width="50" height="50" class="amenity" /><text x="125" y="75" class="text-main">LIFT</text></g>
+    <g id="node-g-stair"><rect x="150" y="50" width="50" height="50" class="amenity" /><text x="175" y="75" class="text-main">STAIR</text></g>
+    <g id="node-g-ent-main"><rect x="450" y="700" width="100" height="50" class="entrance" /><text x="500" y="725" class="text-main">ENTRANCE</text></g>
+</svg>
